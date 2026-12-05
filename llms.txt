@@ -1,6 +1,6 @@
 # Rateo - BNPL Tracker
 
-> Rateo is a mobile app (iPhone and Android) that puts all buy now, pay later installment plans (Klarna, PayPal Pay in 4, Afterpay, Amazon, Scalapay and others) in one dashboard and monthly calendar, with payment reminders. It needs no account and no bank login: plan data stays on the user's phone. Free for up to 3 active plans; Rateo Pro (annual subscription or one-time lifetime purchase, prices shown in the store) adds unlimited plans, a purchase simulator, spending analysis, a wishlist, automatic calendar sync, a Home widget, and backup and export.
+> Rateo is a mobile app (iPhone and Android) that puts all buy now, pay later installment plans (Klarna, PayPal Pay in 4, Afterpay, Amazon, Scalapay and others) in one dashboard and monthly calendar, with payment reminders. It needs no account and no bank login: plan data stays on the user's phone. Free for up to 2 active plans; Rateo Pro (annual subscription or one-time lifetime purchase, prices shown in the store) adds unlimited plans, a purchase simulator, spending analysis, a wishlist, plan import from SMS, email or photo, automatic calendar sync, a Home widget, and backup and export.
 
 Rateo is an independent tool. It does not lend money, does not pay installments, and is not affiliated with Klarna, Afterpay, PayPal, Affirm, Scalapay or any other provider. Provider terms vary by country and store: users should always check their own plan.
 
