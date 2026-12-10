@@ -14,7 +14,7 @@
 .ap2 .ap2-chip{display:flex;width:fit-content;align-items:center;gap:8px;background:#fff;color:#1D63B0;border:1px solid #1D63B0;border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem;margin:0 auto 14px}
 .ap2 .ap2-cur{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 16px;font-size:.95rem}
 .ap2 .ap2-cur label{margin:0;font-size:.95rem;color:var(--mu)}
-.ap2 .ap2-cur select{width:auto;min-width:90px;font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--bd);background:#fff;color:var(--tx)}
+.ap2 .ap2-cur select{width:auto;max-width:100%;min-width:90px;font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--bd);background:#fff;color:var(--tx)}
 .ap2 .ap2-screen{background:var(--bg);color:var(--tx);border-radius:28px;max-width:400px;margin:0 auto 28px;overflow:hidden;border:1px solid #6FA3D6;box-shadow:0 0 0 6px rgba(29,99,176,.12),0 18px 40px rgba(13,21,38,.28);line-height:1.35}
 .ap2 .ap2-screen p,.ap2 .ap2-sheet p{margin:0;font-size:inherit;line-height:inherit;color:inherit}
 .ap2 button{font-family:var(--ff);cursor:pointer;margin:0;font-size:inherit;line-height:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0}
@@ -171,12 +171,22 @@ function parseAmount(v){var t=String(v||'').trim().replace(/,/g,'.');if(!/^(\d+\
 var cur=C.currency;
 var nfE=new Intl.NumberFormat('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2}),
     nfO=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function parts(v){
-  var e=cur==='€',f=(e?nfE:nfO).format(v),i=f.lastIndexOf(e?',':'.');
-  return {big:(e?'':cur)+f.slice(0,i),small:f.slice(i)+(e?' €':'')};
+var CUR=['€','$','£','₹','₦','₱','SAR','RM','Rs','CHF','Rp'];
+var CN={'€':['Euro (€)','Euro (€)','Euro (€)','Euro (€)'],'$':['Dollaro ($)','Dollar ($)','Dollar ($)','Dólar ($)'],'£':['Sterlina (£)','Pound (£)','Pfund (£)','Libra (£)'],'₹':['Rupia indiana (₹)','Indian rupee (₹)','Indische Rupie (₹)','Rupia india (₹)'],'₦':['Naira nigeriana (₦)','Nigerian naira (₦)','Nigerianischer Naira (₦)','Naira nigeriano (₦)'],'₱':['Peso filippino (₱)','Philippine peso (₱)','Philippinischer Peso (₱)','Peso filipino (₱)'],'SAR':['Riyal saudita (SAR)','Saudi riyal (SAR)','Saudi-Riyal (SAR)','Riyal saudí (SAR)'],'RM':['Ringgit malese (RM)','Malaysian ringgit (RM)','Malaysischer Ringgit (RM)','Ringgit malayo (RM)'],'Rs':['Rupia (Rs)','Rupee (Rs)','Rupie (Rs)','Rupia (Rs)'],'CHF':['Franco svizzero (CHF)','Swiss franc (CHF)','Schweizer Franken (CHF)','Franco suizo (CHF)'],'Rp':['Rupia indonesiana (Rp)','Indonesian rupiah (Rp)','Indonesische Rupiah (Rp)','Rupia indonesia (Rp)']};
+var LI={it:0,en:1,de:2,es:3}[C.lang];if(LI===undefined)LI=1;
+function grp(d,sep,ind){if(d.length<=3)return d;var l=d.slice(-3),r=d.slice(0,-3),n=ind?2:3,g=[];while(r.length>n){g.unshift(r.slice(-n));r=r.slice(0,-n);}if(r)g.unshift(r);return g.join(sep)+sep+l;}
+/* stessi formati dell'app: [prefisso, intero, decimali, suffisso] */
+function pp(v){
+  var sp=' ',f,i;
+  if(cur==='€'){f=nfE.format(v);i=f.lastIndexOf(',');return ['',f.slice(0,i),f.slice(i),sp+'€'];}
+  if(cur==='Rp'){var n=Math.round(Math.abs(v));return ['Rp'+sp,(v<0&&n>0?'-':'')+grp(String(n),'.'),'',''];}
+  if(cur==='₹'){var c=Math.round(Math.abs(v)*100),d=String(c%100);if(d.length<2)d='0'+d;return ['₹',(v<0&&c>0?'-':'')+grp(String(Math.floor(c/100)),',',true),'.'+d,''];}
+  f=nfO.format(v);i=f.lastIndexOf('.');
+  return [(cur==='SAR'||cur==='RM'||cur==='Rs'||cur==='CHF')?cur+sp:cur,f.slice(0,i),f.slice(i),''];
 }
-function money(v){var p=parts(v);return p.big+p.small;}
-function cellAmt(v){return (cur==='€'?nfE:nfO).format(v);}
+function parts(v){var p=pp(v);return {big:p[0]+p[1],small:p[2]+p[3]};}
+function money(v){return pp(v).join('');}
+function cellAmt(v){var p=pp(v);return p[1]+p[2];}
 function amount(v,big,small,cb,cs){var p=parts(v);return '<span class="am"><b style="font-size:'+big+'px'+(cb?';color:'+cb:'')+'">'+esc(p.big)+'</b><span style="font-size:'+small+'px'+(cs?';color:'+cs:'')+'">'+esc(p.small)+'</span></span>';}
 var fmtDate=new Intl.DateTimeFormat(C.locale,{year:'numeric',month:'short',day:'numeric'});
 function svg(p,sz){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';}
@@ -192,7 +202,7 @@ var f=blank(),plans=[],sel=today,month=new Date(today.getFullYear(),today.getMon
 function field(id,label,extra){return '<label class="ap2-lab" for="'+id+'">'+esc(label)+'</label><div class="ap2-box"><input id="'+id+'" autocomplete="off" '+extra+'>';}
 root.innerHTML=
 '<div class="ap2-cur"><label for="ap2-cur">'+esc(S.currency)+'</label><select id="ap2-cur">'+
- ['€','$','£'].map(function(c){return '<option value="'+c+'"'+(c===cur?' selected':'')+'>'+c+'</option>';}).join('')+'</select></div>'+
+ CUR.map(function(c){return '<option value="'+c+'"'+(c===cur?' selected':'')+'>'+esc(CN[c][LI])+'</option>';}).join('')+'</select></div>'+
 '<div class="ap2-screen" id="ap2-form">'+
  '<div class="ap2-bar"><span class="ic" aria-hidden="true">'+svg(I.l,28)+'</span><span class="t">'+esc(S.formTitle)+'</span></div><div class="ap2-body">'+
  '<div class="ap2-hero" id="ap2-hero"></div>'+
