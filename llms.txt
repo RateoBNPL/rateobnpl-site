@@ -22,6 +22,7 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [What Happens If You Miss an Afterpay Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-an-afterpay-payment/)
 - [Does Affirm Charge Late Fees? What Happens If You Miss a Payment](https://rateobnpl.com/guides/does-affirm-charge-late-fees/)
 - [What Happens If You Miss a Klarna Pay in 4 Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-a-klarna-pay-in-4-payment/)
+- [PayPal Pay in 4: How Many Plans, Due Dates and Using It Again](https://rateobnpl.com/guides/paypal-pay-in-4-how-many-plans-due-dates-use-again/): Can you have more than one PayPal Pay in 4 plan, change a due date, pause a payment or use it again? What PayPal's help pages say, and how to keep several plans straight.
 
 ## Guide (Italiano)
 - [Come tenere traccia delle rate Klarna, Scalapay e PayPal](https://rateobnpl.com/it/guide/tenere-traccia-rate-klarna-scalapay-paypal/)
@@ -34,6 +35,8 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [PayPal Paga in 3 rate: calendario, scadenze e come non perdere il conto](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-calendario-scadenze/)
 - [PayPal Paga in 3 rate: cosa succede se non riesci a pagare una rata](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-cosa-succede-se-non-paghi/)
 - [Satispay «Paga in 3»: come funzionano le rate, le scadenze e cosa succede se non c'è saldo](https://rateobnpl.com/it/guide/satispay-paga-in-3-rate-calendario-scadenze/)
+- [Come pagare a rate con PayPal: requisiti e perché viene rifiutato](https://rateobnpl.com/it/guide/come-pagare-a-rate-con-paypal-requisiti-e-rifiuto/): Paga in 3 rate (senza interessi) e Paga in 6, 12 o 24 rate: importi, requisiti, come attivarle al checkout e cosa fare se PayPal non te le propone o le rifiuta.
+- [Klarna: in quante rate si può pagare? Paga in 3, 30 giorni e rate](https://rateobnpl.com/it/guide/klarna-in-quante-rate-si-puo-pagare/): Con Klarna in Italia puoi pagare in 3 rate senza interessi, dopo 30 giorni o con un finanziamento da 6 a 12 mesi. Quando si paga la prima rata e come non perdere le scadenze.
 
 ## Anleitungen (Deutsch)
 - [Klarna-, Afterpay- und Affirm-Zahlungen an einem Ort im Blick behalten](https://rateobnpl.com/de/anleitungen/klarna-afterpay-affirm-zahlungen-an-einem-ort/)
@@ -44,6 +47,7 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [Klarna oder PayPal: Zahlungstermine, Raten und Kosten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-oder-paypal-zahlungstermine-im-vergleich/)
 - [Klarna und Scalapay: Zahlungstermine in 3 Raten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-scalapay-zahlungstermine-im-vergleich/)
 - [Rateo, Tabellen und andere BNPL-Apps: So wählst du](https://rateobnpl.com/de/anleitungen/rateo-vs-tabellen-und-andere-bnpl-apps/)
+- [PayPal 30 Tage später zahlen: Limit, Kosten und wenn es nicht geht](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-limit-kosten-verlaengerung/): Bezahlung nach 30 Tagen bei PayPal: Betragsgrenze, Kosten, Verlängerung auf 60 oder 84 Tage, vorzeitige Zahlung und was du tun kannst, wenn die Option fehlt.
 
 ## Guías (Español)
 - [Cómo seguir tus pagos de Klarna, Afterpay y Affirm en un solo sitio](https://rateobnpl.com/es/guias/seguir-pagos-klarna-afterpay-affirm-en-un-solo-sitio/)
@@ -54,6 +58,7 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [Klarna o PayPal: fechas de pago, cuotas y costes comparados en España](https://rateobnpl.com/es/guias/klarna-o-paypal-fechas-de-pago-comparadas/)
 - [Klarna y Scalapay: fechas de pago en 3 plazos comparadas](https://rateobnpl.com/es/guias/klarna-o-scalapay-fechas-de-pago-comparadas/)
 - [Rateo, hojas de cálculo y otras apps BNPL: cómo elegir](https://rateobnpl.com/es/guias/rateo-vs-hojas-de-calculo-y-otras-apps-bnpl/)
+- [Pagar a plazos con PayPal: requisitos y por qué no te deja](https://rateobnpl.com/es/guias/pagar-a-plazos-con-paypal-requisitos-y-por-que-no-te-deja/): Paga en 3 plazos (sin intereses) y Paga en 6, 12 o 24 plazos (con intereses): importes, requisitos, cómo activarlo y qué hacer si PayPal no te lo ofrece.
 
 ## Tools
 - [BNPL payment calendar calculator (en)](https://rateobnpl.com/tools/bnpl-payment-calendar-calculator/)
