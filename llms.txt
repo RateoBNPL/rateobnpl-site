@@ -23,6 +23,7 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [Does Affirm Charge Late Fees? What Happens If You Miss a Payment](https://rateobnpl.com/guides/does-affirm-charge-late-fees/)
 - [What Happens If You Miss a Klarna Pay in 4 Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-a-klarna-pay-in-4-payment/)
 - [PayPal Pay in 4: How Many Plans, Due Dates and Using It Again](https://rateobnpl.com/guides/paypal-pay-in-4-how-many-plans-due-dates-use-again/): Can you have more than one PayPal Pay in 4 plan, change a due date, pause a payment or use it again? What PayPal's help pages say, and how to keep several plans straight.
+- [PayPal Pay in 4 Not Showing Up or Not Approved? What to Check](https://rateobnpl.com/guides/paypal-pay-in-4-not-showing-up-or-not-approved/): Why PayPal Pay in 4 is missing at checkout or your application was declined, where to find the reason, and what PayPal says may improve your chances next time.
 
 ## Guide (Italiano)
 - [Come tenere traccia delle rate Klarna, Scalapay e PayPal](https://rateobnpl.com/it/guide/tenere-traccia-rate-klarna-scalapay-paypal/)
@@ -48,6 +49,7 @@ Rateo is an independent tool. It does not lend money, does not pay installments,
 - [Klarna und Scalapay: Zahlungstermine in 3 Raten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-scalapay-zahlungstermine-im-vergleich/)
 - [Rateo, Tabellen und andere BNPL-Apps: So wählst du](https://rateobnpl.com/de/anleitungen/rateo-vs-tabellen-und-andere-bnpl-apps/)
 - [PayPal 30 Tage später zahlen: Limit, Kosten und wenn es nicht geht](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-limit-kosten-verlaengerung/): Bezahlung nach 30 Tagen bei PayPal: Betragsgrenze, Kosten, Verlängerung auf 60 oder 84 Tage, vorzeitige Zahlung und was du tun kannst, wenn die Option fehlt.
+- [PayPal 30 Tage später zahlen geht nicht (mehr)? Gründe und Lösungen](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-geht-nicht/): Bezahlung nach 30 Tagen wird nicht angezeigt, geht nicht mehr oder wurde abgelehnt: die Voraussetzungen laut PayPal, was du prüfen kannst und welche Rechte du hast.
 
 ## Guías (Español)
 - [Cómo seguir tus pagos de Klarna, Afterpay y Affirm en un solo sitio](https://rateobnpl.com/es/guias/seguir-pagos-klarna-afterpay-affirm-en-un-solo-sitio/)
