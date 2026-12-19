@@ -171,14 +171,15 @@ function parseAmount(v){var t=String(v||'').trim().replace(/,/g,'.');if(!/^(\d+\
 var cur=C.currency;
 var nfE=new Intl.NumberFormat('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2}),
     nfO=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-var CUR=['€','$','£','₹','₦','₱','SAR','RM','Rs','CHF','Rp'];
-var CN={'€':['Euro (€)','Euro (€)','Euro (€)','Euro (€)'],'$':['Dollaro ($)','Dollar ($)','Dollar ($)','Dólar ($)'],'£':['Sterlina (£)','Pound (£)','Pfund (£)','Libra (£)'],'₹':['Rupia indiana (₹)','Indian rupee (₹)','Indische Rupie (₹)','Rupia india (₹)'],'₦':['Naira nigeriana (₦)','Nigerian naira (₦)','Nigerianischer Naira (₦)','Naira nigeriano (₦)'],'₱':['Peso filippino (₱)','Philippine peso (₱)','Philippinischer Peso (₱)','Peso filipino (₱)'],'SAR':['Riyal saudita (SAR)','Saudi riyal (SAR)','Saudi-Riyal (SAR)','Riyal saudí (SAR)'],'RM':['Ringgit malese (RM)','Malaysian ringgit (RM)','Malaysischer Ringgit (RM)','Ringgit malayo (RM)'],'Rs':['Rupia (Rs)','Rupee (Rs)','Rupie (Rs)','Rupia (Rs)'],'CHF':['Franco svizzero (CHF)','Swiss franc (CHF)','Schweizer Franken (CHF)','Franco suizo (CHF)'],'Rp':['Rupia indonesiana (Rp)','Indonesian rupiah (Rp)','Indonesische Rupiah (Rp)','Rupia indonesia (Rp)']};
+var CUR=['€','$','£','₹','₦','₱','SAR','RM','Rs','CHF','Rp','¥'];
+var CN={'€':['Euro (€)','Euro (€)','Euro (€)','Euro (€)'],'$':['Dollaro ($)','Dollar ($)','Dollar ($)','Dólar ($)'],'£':['Sterlina (£)','Pound (£)','Pfund (£)','Libra (£)'],'₹':['Rupia indiana (₹)','Indian rupee (₹)','Indische Rupie (₹)','Rupia india (₹)'],'₦':['Naira nigeriana (₦)','Nigerian naira (₦)','Nigerianischer Naira (₦)','Naira nigeriano (₦)'],'₱':['Peso filippino (₱)','Philippine peso (₱)','Philippinischer Peso (₱)','Peso filipino (₱)'],'SAR':['Riyal saudita (SAR)','Saudi riyal (SAR)','Saudi-Riyal (SAR)','Riyal saudí (SAR)'],'RM':['Ringgit malese (RM)','Malaysian ringgit (RM)','Malaysischer Ringgit (RM)','Ringgit malayo (RM)'],'Rs':['Rupia (Rs)','Rupee (Rs)','Rupie (Rs)','Rupia (Rs)'],'CHF':['Franco svizzero (CHF)','Swiss franc (CHF)','Schweizer Franken (CHF)','Franco suizo (CHF)'],'¥':['Yen (¥)','Japanese yen (¥)','Japanischer Yen (¥)','Yen japonés (¥)'],'Rp':['Rupia indonesiana (Rp)','Indonesian rupiah (Rp)','Indonesische Rupiah (Rp)','Rupia indonesia (Rp)']};
 var LI={it:0,en:1,de:2,es:3}[C.lang];if(LI===undefined)LI=1;
 function grp(d,sep,ind){if(d.length<=3)return d;var l=d.slice(-3),r=d.slice(0,-3),n=ind?2:3,g=[];while(r.length>n){g.unshift(r.slice(-n));r=r.slice(0,-n);}if(r)g.unshift(r);return g.join(sep)+sep+l;}
 /* stessi formati dell'app: [prefisso, intero, decimali, suffisso] */
 function pp(v){
   var sp=' ',f,i;
   if(cur==='€'){f=nfE.format(v);i=f.lastIndexOf(',');return ['',f.slice(0,i),f.slice(i),sp+'€'];}
+  if(cur==='¥'){var y=Math.round(Math.abs(v));return ['¥',(v<0&&y>0?'-':'')+grp(String(y),','),'',''];}
   if(cur==='Rp'){var n=Math.round(Math.abs(v));return ['Rp'+sp,(v<0&&n>0?'-':'')+grp(String(n),'.'),'',''];}
   if(cur==='₹'){var c=Math.round(Math.abs(v)*100),d=String(c%100);if(d.length<2)d='0'+d;return ['₹',(v<0&&c>0?'-':'')+grp(String(Math.floor(c/100)),',',true),'.'+d,''];}
   f=nfO.format(v);i=f.lastIndexOf('.');
