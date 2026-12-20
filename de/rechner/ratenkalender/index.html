@@ -367,7 +367,7 @@ var tx=null,ty=null,cb=$('ap2-calbody');
 cb.addEventListener('touchstart',function(e){if(e.touches.length===1){tx=e.touches[0].clientX;ty=e.touches[0].clientY;}else tx=null;},{passive:true});
 cb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy))go(dx<0?1:-1);},{passive:true});
 $('ap2-save').addEventListener('click',function(){
-  if(!valid())return;
+  if(!valid())return;try{if(window.umami)umami.track('calc-plan-saved');}catch(e){}
   var p={title:f.title.trim(),merchant:f.merchant.trim(),prov:f.prov,color:colorOf(f.prov),src:f.src,n:f.n,every:f.every,first:f.first,total:parseAmount(f.total)};
   plans.push(p);f=blank();
   ['ap2-total','ap2-title','ap2-merch','ap2-date'].forEach(function(i){$(i).value='';});
