@@ -116,3 +116,9 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 
 .navc{color:var(--teal);font-weight:700;font-size:15px;text-decoration:none;padding:5px 12px;border:1.5px solid var(--teal);border-radius:8px;white-space:nowrap}.navc:hover{background:var(--teal);color:var(--onteal)}.navl{color:var(--text);font-weight:650;font-size:15px;text-decoration:none;padding:5px 2px}.navl:hover{color:var(--teal)}
 @media(max-width:600px){.bar{height:auto;min-height:56px;flex-wrap:wrap;row-gap:6px;padding-top:6px;padding-bottom:6px}nav{gap:10px}.navc{font-size:14px;padding:4px 9px}}
+
+.navd{background:var(--teal);color:var(--onteal);font-weight:700;font-size:14px;text-decoration:none;padding:7px 14px;border-radius:10px;white-space:nowrap}.navd:hover{filter:brightness(1.08)}
+header .bar.wrap{max-width:1160px;padding:0 24px}
+nav{flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:1040px){.bar{height:auto;min-height:56px;flex-wrap:wrap;row-gap:6px;padding-top:8px;padding-bottom:8px}nav{margin-left:0;width:100%;justify-content:flex-start;gap:6px 14px}}
+@media(max-width:600px){nav a.navl:nth-child(1),nav a.navl:nth-child(2),nav a.navl:nth-child(4){display:none}}
