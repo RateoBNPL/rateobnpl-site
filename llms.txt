@@ -1,79 +1,76 @@
 # Rateo - BNPL Tracker
 
-> Rateo is a mobile app (iPhone and Android) that puts all buy now, pay later installment plans (Klarna, PayPal Pay in 4, Afterpay, Amazon, Scalapay and others) in one dashboard and monthly calendar, with payment reminders. It needs no account and no bank login: plan data stays on the user's phone. Free for up to 2 active plans; Rateo Pro (annual subscription or one-time lifetime purchase, prices shown in the store) adds unlimited plans, a purchase simulator, spending analysis, a wishlist, automatic calendar sync, a Home widget, and backup and export.
+> Rateo is a mobile app (iPhone and Android) that puts every buy now, pay later plan (Klarna, PayPal, Afterpay, Affirm, Scalapay, Satispay and others) in one calendar, with reminders 48 and 24 hours before each payment. It needs no account and no bank login. The website is available in English, Italian, German and Spanish.
 
-Rateo is an independent tool. It does not lend money, does not pay installments, and is not affiliated with Klarna, Afterpay, PayPal, Affirm, Scalapay or any other provider. Provider terms vary by country and store: users should always check their own plan.
+Rateo is a tracker: it does not lend money, does not connect to banks and does not move payments. The guides on this site quote the providers' own help pages and say when a point is not verified.
 
-## Facts about the app
-- Reminders: a notification 48 and 24 hours before each due date.
-- Privacy: no account, no bank connection, data stored on the device.
-- Languages: English, Italian, German, Spanish.
-- Stores: App Store (iPhone) and Google Play (Android).
+## App and tools (English)
+- [Rateo BNPL Tracker: Calendar and Reminders for Klarna, PayPal](https://rateobnpl.com/): Track every buy now pay later plan in one calendar, with reminders 48 and 24 hours before each payment. No account, no bank login. Free for up to 2 plans.
+- [BNPL Payment Calendar Calculator: Klarna, PayPal, Afterpay](https://rateobnpl.com/tools/bnpl-payment-calendar-calculator/): Free preview of the Rateo app: add a pay later purchase and see every due date in the calendar. Runs in your browser, nothing is sent or saved.
 
 ## Guides (English)
-- [How to Track Klarna, Afterpay and Affirm Payments in One Place](https://rateobnpl.com/guides/track-klarna-afterpay-affirm-payments/): how to put every due date in one calendar with reminders and no bank login.
-- [Klarna Pay in 4: Payment Calendar and How to Avoid Overlapping Due Dates](https://rateobnpl.com/guides/klarna-pay-in-4-payment-calendar/): how the two-week schedule works and how plans pile into the same week.
-- [How Many BNPL Plans Can You Manage Without Missing a Due Date?](https://rateobnpl.com/guides/how-many-bnpl-plans-can-you-manage/): count payments, not plans; find the busiest fortnight; set a limit.
-- [Klarna Pay in 4 vs Afterpay: Payment Schedules Compared](https://rateobnpl.com/guides/klarna-vs-afterpay-payment-schedule/): where the schedules differ and how they interleave.
-
-- [Rateo vs spreadsheets and other BNPL trackers: how to choose](https://rateobnpl.com/guides/rateo-vs-spreadsheets-and-other-bnpl-trackers/): what to compare when picking a way to track installment plans.
-- [PayPal Pay in 4: Payment Calendar and How to Keep Track of Every Due Date](https://rateobnpl.com/guides/paypal-pay-in-4-payment-calendar/)
-- [What Happens If You Miss a PayPal Pay in 4 Payment?](https://rateobnpl.com/guides/what-happens-if-you-miss-a-paypal-pay-in-4-payment/)
-- [What Happens If You Miss an Afterpay Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-an-afterpay-payment/)
-- [Does Affirm Charge Late Fees? What Happens If You Miss a Payment](https://rateobnpl.com/guides/does-affirm-charge-late-fees/)
-- [What Happens If You Miss a Klarna Pay in 4 Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-a-klarna-pay-in-4-payment/)
+- [Guides](https://rateobnpl.com/guides/): Practical guides to tracking Klarna, Afterpay and Affirm payments and keeping pay later due dates under control.
+- [Does Affirm Charge Late Fees? Missed Payments Explained](https://rateobnpl.com/guides/does-affirm-charge-late-fees/): Affirm says it never charges late fees. What its help center and terms say about missed payments, credit reporting, hardship support and Pay in 4.
+- [How Many BNPL Plans Can You Manage at Once?](https://rateobnpl.com/guides/how-many-bnpl-plans-can-you-manage/): There is no safe number of pay later plans. Count payments, not plans, find your busiest fortnight and set a limit before you add the next one.
+- [Klarna Pay in 4 Payment Calendar: Avoid Overlapping Dates](https://rateobnpl.com/guides/klarna-pay-in-4-payment-calendar/): Klarna Pay in 4 charges every two weeks. See how the calendar works, how three plans can pile into the same week, and how to keep them apart.
+- [Klarna Pay in 4 vs Afterpay: Payment Schedules Compared](https://rateobnpl.com/guides/klarna-vs-afterpay-payment-schedule/): Both split a purchase into four payments every two weeks. Here is where the schedules differ, how they interleave, and how to keep both in one calendar.
 - [PayPal Pay in 4: How Many Plans, Due Dates and Using It Again](https://rateobnpl.com/guides/paypal-pay-in-4-how-many-plans-due-dates-use-again/): Can you have more than one PayPal Pay in 4 plan, change a due date, pause a payment or use it again? What PayPal's help pages say, and how to keep several plans straight.
 - [PayPal Pay in 4 Not Showing Up or Not Approved? What to Check](https://rateobnpl.com/guides/paypal-pay-in-4-not-showing-up-or-not-approved/): Why PayPal Pay in 4 is missing at checkout or your application was declined, where to find the reason, and what PayPal says may improve your chances next time.
+- [PayPal Pay in 4 Payment Calendar: Track Every Due Date](https://rateobnpl.com/guides/paypal-pay-in-4-payment-calendar/): PayPal Pay in 4 splits a purchase into four payments, one every two weeks. How the schedule works, where to find it and how to line it up with other plans.
+- [Rateo vs Spreadsheets and Other BNPL Trackers](https://rateobnpl.com/guides/rateo-vs-spreadsheets-and-other-bnpl-trackers/): Provider apps, spreadsheets, calendars or a BNPL tracker app: what each does well, what to check before choosing, and where Rateo fits.
+- [Track Klarna, Afterpay and Affirm Payments in One Place](https://rateobnpl.com/guides/track-klarna-afterpay-affirm-payments/): Each provider shows only its own plans. Here is how to put every Klarna, Afterpay and Affirm due date in one calendar, with reminders and no bank login.
+- [What Happens If You Miss a Klarna Pay in 4 Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-a-klarna-pay-in-4-payment/): What Klarna's US pages say about a failed Pay in 4 payment: the retry, the late fee of up to $7, the 25% cap, credit reporting and collections.
+- [What Happens If You Miss a PayPal Pay in 4 Payment?](https://rateobnpl.com/guides/what-happens-if-you-miss-a-paypal-pay-in-4-payment/): What PayPal says about missed Pay in 4 repayments, what can cause a charge to fail, how to fix it, and how it compares with providers that charge late fees.
+- [What Happens If You Miss an Afterpay Payment? (US)](https://rateobnpl.com/guides/what-happens-if-you-miss-an-afterpay-payment/): What Afterpay's US help pages say about missed Pay in 4 payments: the late fee cap, the grace period, rescheduling, spending limits and credit reporting.
 
-## Guide (Italiano)
-- [Come tenere traccia delle rate Klarna, Scalapay e PayPal](https://rateobnpl.com/it/guide/tenere-traccia-rate-klarna-scalapay-paypal/)
-- [Klarna, Scalapay e PayPal a rate: cosa cambia dal 20 novembre 2026](https://rateobnpl.com/it/guide/paga-a-rate-nuova-direttiva-credito-consumo-cosa-cambia/)
-- [Klarna Paga in 3 rate: calendario e scadenze](https://rateobnpl.com/it/guide/klarna-paga-in-3-rate-calendario-scadenze/)
-- [Klarna e Scalapay: scadenze a confronto](https://rateobnpl.com/it/guide/klarna-scalapay-scadenze-a-confronto/)
-- [Quanti piani a rate gestire senza saltare scadenze](https://rateobnpl.com/it/guide/quanti-piani-a-rate-gestire-senza-saltare-scadenze/)
-
-- [Rateo, fogli di calcolo e altre app BNPL: come scegliere](https://rateobnpl.com/it/guide/rateo-vs-fogli-di-calcolo-e-altre-app-bnpl/)
-- [PayPal Paga in 3 rate: calendario, scadenze e come non perdere il conto](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-calendario-scadenze/)
-- [PayPal Paga in 3 rate: cosa succede se non riesci a pagare una rata](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-cosa-succede-se-non-paghi/)
-- [Satispay «Paga in 3»: come funzionano le rate, le scadenze e cosa succede se non c'è saldo](https://rateobnpl.com/it/guide/satispay-paga-in-3-rate-calendario-scadenze/)
-- [Come pagare a rate con PayPal: requisiti e perché viene rifiutato](https://rateobnpl.com/it/guide/come-pagare-a-rate-con-paypal-requisiti-e-rifiuto/): Paga in 3 rate (senza interessi) e Paga in 6, 12 o 24 rate: importi, requisiti, come attivarle al checkout e cosa fare se PayPal non te le propone o le rifiuta.
+## Italiano
+- [Rateo: scadenzario rate BNPL per Klarna, Scalapay, PayPal](https://rateobnpl.com/it/): Tutti i piani paga dopo in un calendario, con promemoria 48 e 24 ore prima di ogni rata. Niente account né accesso alla banca. Gratis fino a 2 piani.
+- [Calcolatore calendario rate: Klarna, PayPal, Scalapay, Afterpay](https://rateobnpl.com/it/strumenti/calcolatore-calendario-rate/): Anteprima gratuita dell'app Rateo: inserisci il tuo acquisto a rate e vedi tutte le scadenze nel calendario, esattamente come le mostra l'app. Funziona nel browser, non invia né salva nulla.
+- [Guide](https://rateobnpl.com/it/guide/): Guide pratiche per tenere traccia delle rate Klarna, Scalapay, PayPal e Satispay e non perdere nessuna scadenza.
+- [Pagare a rate con PayPal: requisiti e perché non funziona](https://rateobnpl.com/it/guide/come-pagare-a-rate-con-paypal-requisiti-e-rifiuto/): Come pagare a rate con PayPal: importi, requisiti, quante rate e perché Paga in 3 rate non compare, non funziona o viene rifiutato. Cosa controllare prima di riprovare.
 - [Klarna: in quante rate si può pagare? Paga in 3, 30 giorni e rate](https://rateobnpl.com/it/guide/klarna-in-quante-rate-si-puo-pagare/): Con Klarna in Italia puoi pagare in 3 rate senza interessi, dopo 30 giorni o con un finanziamento da 6 a 12 mesi. Quando si paga la prima rata e come non perdere le scadenze.
+- [Klarna Paga in 3 rate: calendario scadenze e accavallamenti](https://rateobnpl.com/it/guide/klarna-paga-in-3-rate-calendario-scadenze/): Con Klarna in Italia le 3 rate sono una ogni 30 giorni. Ecco come funziona il calendario e come tenere d'occhio più piani insieme.
+- [Klarna e Scalapay: scadenze a confronto](https://rateobnpl.com/it/guide/klarna-scalapay-scadenze-a-confronto/): Klarna ogni 30 giorni, Scalapay una rata al mese: ecco come funzionano le due scadenze, quando si accavallano e come tenerle in un solo calendario.
+- [Rate Klarna, Scalapay, PayPal: cosa cambia dal 20/11/2026](https://rateobnpl.com/it/guide/paga-a-rate-nuova-direttiva-credito-consumo-cosa-cambia/): La nuova direttiva sul credito ai consumatori e il D.Lgs. 212/2025: cosa dicono le fonti sulle rate senza interessi, cosa non è verificato e cosa non cambia.
+- [PayPal Paga in 3 rate: calendario e scadenze](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-calendario-scadenze/): PayPal Paga in 3 rate: un pagamento subito e due mensili. Come funziona il piano, dove trovare le date e come affiancarlo ad altri piani a rate.
+- [PayPal Paga in 3 rate: se salti una rata ci sono penali?](https://rateobnpl.com/it/guide/paypal-paga-in-3-rate-cosa-succede-se-non-paghi/): PayPal Paga in 3 rate: secondo PayPal nessuna penale di ritardo e TAEG 0%. Cosa succede se un addebito non va a buon fine, cosa fare e come non arrivarci.
+- [Quanti piani a rate puoi gestire senza saltare scadenze?](https://rateobnpl.com/it/guide/quanti-piani-a-rate-gestire-senza-saltare-scadenze/): Non esiste un numero sicuro di piani a rate. Conta i pagamenti, trova la quindicina più piena e fissa un limite prima di aggiungere il prossimo.
+- [Rateo, fogli di calcolo e altre app BNPL: come scegliere](https://rateobnpl.com/it/guide/rateo-vs-fogli-di-calcolo-e-altre-app-bnpl/): App dei provider, fogli di calcolo, calendario o app per le rate: cosa fa bene ciascuno, cosa controllare e dove Rateo è adatto e dove no.
+- [Satispay Paga in 3: rate, scadenze e cosa succede senza saldo](https://rateobnpl.com/it/guide/satispay-paga-in-3-rate-calendario-scadenze/): Come funziona Satispay Paga in 3: prima rata subito, le altre dopo 1 e 2 mesi, TAEG 0%, requisiti, resi e cosa succede se l'addebito non va a buon fine.
+- [Tieni traccia delle rate Klarna, Scalapay e PayPal in un posto](https://rateobnpl.com/it/guide/tenere-traccia-rate-klarna-scalapay-paypal/): Ogni servizio mostra solo le sue rate. Ecco come mettere tutte le scadenze in un unico calendario, con promemoria e senza collegare la banca.
 
-## Anleitungen (Deutsch)
-- [Klarna-, Afterpay- und Affirm-Zahlungen an einem Ort im Blick behalten](https://rateobnpl.com/de/anleitungen/klarna-afterpay-affirm-zahlungen-an-einem-ort/)
-- [Klarna Pay in 4: Zahlungskalender und wie du überschneidende Fälligkeiten vermeidest](https://rateobnpl.com/de/anleitungen/klarna-pay-in-4-zahlungskalender/)
-- [Wie viele BNPL-Pläne kannst du verwalten, ohne eine Fälligkeit zu verpassen?](https://rateobnpl.com/de/anleitungen/wie-viele-bnpl-plaene-kannst-du-verwalten/)
-- [PayPal Ratenzahlung und Zahlung nach 30 Tagen: Fälligkeiten im Blick behalten](https://rateobnpl.com/de/anleitungen/paypal-ratenzahlung-und-30-tage-faelligkeiten/)
-- [PayPal Ratenzahlung: Was passiert, wenn eine Rate nicht abgebucht werden kann?](https://rateobnpl.com/de/anleitungen/paypal-ratenzahlung-was-passiert-wenn-du-nicht-zahlst/)
-- [Klarna oder PayPal: Zahlungstermine, Raten und Kosten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-oder-paypal-zahlungstermine-im-vergleich/)
-- [Klarna und Scalapay: Zahlungstermine in 3 Raten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-scalapay-zahlungstermine-im-vergleich/)
-- [Rateo, Tabellen und andere BNPL-Apps: So wählst du](https://rateobnpl.com/de/anleitungen/rateo-vs-tabellen-und-andere-bnpl-apps/)
-- [PayPal 30 Tage später zahlen: Limit, Kosten und wenn es nicht geht](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-limit-kosten-verlaengerung/): Bezahlung nach 30 Tagen bei PayPal: Betragsgrenze, Kosten, Verlängerung auf 60 oder 84 Tage, vorzeitige Zahlung und was du tun kannst, wenn die Option fehlt.
-- [PayPal 30 Tage später zahlen geht nicht (mehr)? Gründe und Lösungen](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-geht-nicht/): Bezahlung nach 30 Tagen wird nicht angezeigt, geht nicht mehr oder wurde abgelehnt: die Voraussetzungen laut PayPal, was du prüfen kannst und welche Rechte du hast.
+## Deutsch
+- [Rateo: Ratenkauf-Kalender für Klarna, PayPal, Scalapay](https://rateobnpl.com/de/): Alle „Später bezahlen“-Pläne in einem Kalender, mit Erinnerung 48 und 24 Stunden vor jeder Fälligkeit. Kein Konto, kein Bank-Login. Kostenlos bis 2 Pläne.
+- [Ratenkalender-Rechner: Klarna, PayPal, Scalapay, Afterpay](https://rateobnpl.com/de/rechner/ratenkalender/): Kostenlose Vorschau der Rateo-App: Ratenkauf eintragen und alle Fälligkeiten im Kalender sehen. Läuft im Browser, nichts wird gesendet oder gespeichert.
+- [Anleitungen](https://rateobnpl.com/de/anleitungen/): Praktische Anleitungen, um Zahlungen bei Klarna, Afterpay und Affirm im Blick zu behalten und keine Fälligkeit zu verpassen.
 - [Beste App für Klarna- und PayPal-Ratenzahlungen: 3 im Vergleich](https://rateobnpl.com/de/anleitungen/beste-app-ratenzahlungen-klarna-paypal/): Rateo, Finanzguru oder Outbank? Welche App deine Raten bei Klarna und PayPal im Blick behält, was sie kostet, ob du dein Konto verbinden musst und wo jede Grenzen hat.
+- [Klarna, Afterpay, Affirm: Zahlungen an einem Ort verfolgen](https://rateobnpl.com/de/anleitungen/klarna-afterpay-affirm-zahlungen-an-einem-ort/): Jeder Anbieter zeigt nur seine Pläne. So legst du alle Fälligkeiten von Klarna, Afterpay und Affirm in einen Kalender, mit Erinnerungen, ohne Bank-Login.
+- [Klarna oder PayPal: Zahlungstermine und Raten im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-oder-paypal-zahlungstermine-im-vergleich/): Klarna und PayPal in Deutschland: Zahlung nach 30 Tagen, 3 Teilzahlungen, Ratenzahlung. Wann was fällig wird und wie du alle Termine im Blick behältst.
+- [Klarna Pay in 4: Zahlungskalender ohne Überschneidungen](https://rateobnpl.com/de/anleitungen/klarna-pay-in-4-zahlungskalender/): Klarna Pay in 4 bucht alle zwei Wochen ab. So funktioniert der Kalender, wie sich drei Pläne in einer Woche stapeln und wie du sie auseinanderhältst.
+- [Klarna und Scalapay: Zahlungstermine im Vergleich](https://rateobnpl.com/de/anleitungen/klarna-scalapay-zahlungstermine-im-vergleich/): Klarna und Scalapay teilen einen Kauf in 3 zinsfreie Zahlungen. Wann sie fällig sind und wie du beide Pläne in einem Kalender siehst.
+- [PayPal 30 Tage später zahlen geht nicht (mehr)? Gründe und Lösungen](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-geht-nicht/): Bezahlung nach 30 Tagen wird nicht angezeigt, geht nicht mehr oder wurde abgelehnt: die Voraussetzungen laut PayPal, was du prüfen kannst und welche Rechte du hast.
+- [PayPal 30 Tage später zahlen: Schufa, Limit, Kosten, geht nicht](https://rateobnpl.com/de/anleitungen/paypal-30-tage-spaeter-zahlen-limit-kosten-verlaengerung/): PayPal „Bezahlung nach 30 Tagen“: Schufa und Bonitätsprüfung, Limit bis 3.000 €, Gebühren, Verlängerung auf 60 oder 84 Tage und was tun, wenn die Option fehlt.
+- [PayPal Ratenzahlung und 30 Tage: Fälligkeiten im Blick](https://rateobnpl.com/de/anleitungen/paypal-ratenzahlung-und-30-tage-faelligkeiten/): PayPal bietet in Deutschland Zahlung nach 30 Tagen und Ratenzahlung in 3, 6, 12 oder 24 Raten. Die Unterschiede und wie du alle Fälligkeiten behältst.
+- [PayPal Ratenzahlung: Was, wenn eine Rate scheitert?](https://rateobnpl.com/de/anleitungen/paypal-ratenzahlung-was-passiert-wenn-du-nicht-zahlst/): Was PayPal zu fehlgeschlagenen Lastschriften und Zahlungsverzug sagt, was bei der Zahlung nach 30 Tagen gilt und wie du es vermeidest.
+- [Rateo, Tabellen und andere BNPL-Apps: So wählst du](https://rateobnpl.com/de/anleitungen/rateo-vs-tabellen-und-andere-bnpl-apps/): Apps der Anbieter, Tabellen, Kalender oder eine BNPL-Tracker-App: was jede Lösung gut kann, was du prüfen solltest und wo Rateo passt und wo nicht.
+- [Wie viele BNPL-Pläne kannst du verwalten?](https://rateobnpl.com/de/anleitungen/wie-viele-bnpl-plaene-kannst-du-verwalten/): Es gibt keine sichere Zahl an Pay-later-Plänen. Zähle Zahlungen statt Pläne, finde deine vollste Zweiwochenphase und setze dir eine Grenze.
 
-## Guías (Español)
-- [Cómo seguir tus pagos de Klarna, Afterpay y Affirm en un solo sitio](https://rateobnpl.com/es/guias/seguir-pagos-klarna-afterpay-affirm-en-un-solo-sitio/)
-- [Klarna Pay in 4: calendario de pagos y cómo evitar vencimientos que se solapan](https://rateobnpl.com/es/guias/klarna-pay-in-4-calendario-de-pagos/)
-- [¿Cuántos planes BNPL puedes manejar sin fallar un vencimiento?](https://rateobnpl.com/es/guias/cuantos-planes-bnpl-puedes-manejar/)
-- [PayPal Paga en 3 plazos: calendario de cuotas y cómo no perder el hilo](https://rateobnpl.com/es/guias/paypal-paga-en-3-plazos-calendario-de-cuotas/)
-- [PayPal Paga en 3 plazos: qué pasa si no puedes pagar una cuota](https://rateobnpl.com/es/guias/paypal-paga-en-3-plazos-que-pasa-si-no-pagas/)
-- [Klarna o PayPal: fechas de pago, cuotas y costes comparados en España](https://rateobnpl.com/es/guias/klarna-o-paypal-fechas-de-pago-comparadas/)
-- [Klarna y Scalapay: fechas de pago en 3 plazos comparadas](https://rateobnpl.com/es/guias/klarna-o-scalapay-fechas-de-pago-comparadas/)
-- [Rateo, hojas de cálculo y otras apps BNPL: cómo elegir](https://rateobnpl.com/es/guias/rateo-vs-hojas-de-calculo-y-otras-apps-bnpl/)
+## Español
+- [Rateo: calendario de pagos a plazos para Klarna, PayPal](https://rateobnpl.com/es/): Todos tus planes «compra ahora, paga después» en un calendario, con aviso 48 y 24 horas antes de cada pago. Sin cuenta ni banco. Gratis hasta 2 planes.
+- [Calculadora de cuotas: Klarna, PayPal, Scalapay, Afterpay](https://rateobnpl.com/es/herramientas/calculadora-calendario-cuotas/): Vista previa gratuita de Rateo: añade tu compra a plazos y mira los vencimientos en el calendario. Funciona en tu navegador, no envía ni guarda nada.
+- [Guías](https://rateobnpl.com/es/guias/): Guías prácticas para seguir tus pagos de Klarna, Afterpay y Affirm y no fallar ningún vencimiento.
+- [¿Cuántos planes BNPL puedes manejar sin perder un vencimiento?](https://rateobnpl.com/es/guias/cuantos-planes-bnpl-puedes-manejar/): No hay un número seguro de planes de pago aplazado. Cuenta pagos, no planes, encuentra tu quincena más cargada y fija un límite antes de añadir el siguiente.
+- [Klarna o PayPal en España: fechas de pago y costes](https://rateobnpl.com/es/guias/klarna-o-paypal-fechas-de-pago-comparadas/): Klarna y PayPal en España: Paga en 3 plazos, en 30 días y financiación. Cuándo vence cada pago, qué pasa si te retrasas y cómo llevarlo en un calendario.
+- [Klarna y Scalapay: fechas de pago en 3 plazos comparadas](https://rateobnpl.com/es/guias/klarna-o-scalapay-fechas-de-pago-comparadas/): Klarna y Scalapay dividen una compra en 3 pagos sin intereses. Cuándo vence cada pago, qué cambia si te retrasas y cómo verlos en un calendario.
+- [Klarna Pay in 4: calendario de pagos sin solapamientos](https://rateobnpl.com/es/guias/klarna-pay-in-4-calendario-de-pagos/): Klarna Pay in 4 cobra cada dos semanas. Mira cómo funciona el calendario, cómo tres planes se amontonan en una semana y cómo mantenerlos separados.
 - [Pagar a plazos con PayPal: requisitos y por qué no te deja](https://rateobnpl.com/es/guias/pagar-a-plazos-con-paypal-requisitos-y-por-que-no-te-deja/): Paga en 3 plazos (sin intereses) y Paga en 6, 12 o 24 plazos (con intereses): importes, requisitos, cómo activarlo y qué hacer si PayPal no te lo ofrece.
+- [PayPal Paga en 3 plazos: calendario de cuotas](https://rateobnpl.com/es/guias/paypal-paga-en-3-plazos-calendario-de-cuotas/): PayPal Paga en 3 plazos: un pago al comprar y dos mensuales. Cómo funciona, dónde ver las fechas y cómo juntarlo con tus otros planes.
+- [PayPal Paga en 3 plazos: qué pasa si no puedes pagar](https://rateobnpl.com/es/guias/paypal-paga-en-3-plazos-que-pasa-si-no-pagas/): Qué dice PayPal sobre Paga en 3 plazos: costes, datos a agencias de crédito, qué hacer si falla un cobro y cómo evitarlo con un calendario único.
+- [Rateo, hojas de cálculo y otras apps BNPL: cómo elegir](https://rateobnpl.com/es/guias/rateo-vs-hojas-de-calculo-y-otras-apps-bnpl/): Apps de proveedores, hojas de cálculo, calendario o una app BNPL: qué hace bien cada una, qué revisar y dónde encaja Rateo y dónde no.
+- [Sigue tus pagos de Klarna, Afterpay y Affirm en un sitio](https://rateobnpl.com/es/guias/seguir-pagos-klarna-afterpay-affirm-en-un-solo-sitio/): Cada proveedor muestra solo sus planes. Pon todos los vencimientos de Klarna, Afterpay y Affirm en un calendario, con avisos y sin conectar el banco.
 
-## Tools
-- [BNPL payment calendar calculator (en)](https://rateobnpl.com/tools/bnpl-payment-calendar-calculator/)
-- [Calcolatore del calendario delle rate (it)](https://rateobnpl.com/it/strumenti/calcolatore-calendario-rate/)
-- [Ratenkalender-Rechner (de)](https://rateobnpl.com/de/rechner/ratenkalender/)
-- [Calculadora del calendario de cuotas (es)](https://rateobnpl.com/es/herramientas/calculadora-calendario-cuotas/)
-
-## Main pages
-- [Home (English)](https://rateobnpl.com/)
-- [Home (Italiano)](https://rateobnpl.com/it/)
-- [Home (Deutsch)](https://rateobnpl.com/de/)
-- [Home (Español)](https://rateobnpl.com/es/)
-- [Guides index](https://rateobnpl.com/guides/) ([it](https://rateobnpl.com/it/guide/), [de](https://rateobnpl.com/de/anleitungen/), [es](https://rateobnpl.com/es/guias/))
-- [Privacy](https://rateobnpl.com/privacy/)
-- [Support](https://rateobnpl.com/support/)
+## Optional
+- [Support](https://rateobnpl.com/support/): contact and help for questions, problems and bug reports
+- [Privacy policy](https://rateobnpl.com/privacy/): which data is processed, where it stays and how to manage it
+- [Data deletion](https://rateobnpl.com/data-deletion/): how to delete your data in the app
+- [Notify me of new versions](https://rateobnpl.com/updates/): one email for each new version, only for your system
