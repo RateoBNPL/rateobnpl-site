@@ -122,3 +122,15 @@ header .bar.wrap{max-width:1160px;padding:0 24px}
 nav{flex-wrap:wrap;justify-content:flex-end}
 @media(max-width:1040px){.bar{height:auto;min-height:56px;flex-wrap:wrap;row-gap:6px;padding-top:8px;padding-bottom:8px}nav{margin-left:0;width:100%;justify-content:flex-start;gap:6px 14px}}
 @media(max-width:600px){nav a.navl:nth-child(1),nav a.navl:nth-child(2),nav a.navl:nth-child(4){display:none}}
+
+/* riquadro Prova Rateo nelle guide (25/12/2026) */
+.rateo-box{display:flex;align-items:center;gap:16px;margin:24px 0;padding:18px 20px;border-radius:16px;background:#1D63B0;color:#fff;box-shadow:0 10px 24px rgba(22,78,140,.25)}
+.rateo-box img{width:56px;height:56px;border-radius:13px;flex:none;margin:0}
+.rateo-box-t{flex:1 1 auto;min-width:0;text-align:left}
+.rateo-box-t strong{display:block;font-size:1.12rem;line-height:1.3;color:#fff}
+.rateo-box-t span{display:block;margin-top:3px;font-size:.95rem;line-height:1.4;color:#fff}
+.rateo-box-b{display:flex;gap:10px;flex:none}
+.rateo-box-b a,.rateo-box-b a:visited{display:inline-block;padding:11px 16px;border-radius:999px;background:#fff;color:#0D1526;font-weight:700;font-size:.95rem;line-height:1.2;text-decoration:none;white-space:nowrap}
+.rateo-box-b a:hover{background:#DFEEFB}
+.rateo-box-b a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:680px){.rateo-box{flex-wrap:wrap;padding:16px}.rateo-box-t{flex:1 1 0}.rateo-box-b{flex:1 1 100%}.rateo-box-b a{flex:1;text-align:center}}
