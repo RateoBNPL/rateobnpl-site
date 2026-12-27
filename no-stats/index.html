@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Statistiche – Rateo</title>
+<style>body{font-family:system-ui,sans-serif;background:#DFEEFB;color:#0D1526;margin:0;padding:48px 20px;text-align:center}h1{font-size:24px}p{font-size:17px;line-height:1.5}button{font-size:17px;font-weight:700;padding:13px 26px;border:0;border-radius:999px;background:#0D1526;color:#fff}</style>
+</head><body><h1 id="t">Un momento…</h1><p id="p"></p><button id="b" type="button">Conta di nuovo</button><p><a href="/">Vai al sito</a></p>
+<script>
+(function(){var K="umami.disabled",t=document.getElementById("t"),p=document.getElementById("p"),b=document.getElementById("b");
+function show(){var off=localStorage.getItem(K);
+t.textContent=off?"Le tue visite non vengono contate":"Le tue visite vengono contate";
+p.textContent="Vale solo per questo browser su questo dispositivo.";
+b.textContent=off?"Conta di nuovo":"Non contare le mie visite"}
+b.onclick=function(){if(localStorage.getItem(K))localStorage.removeItem(K);else localStorage.setItem(K,"1");show()};
+try{localStorage.setItem(K,"1");show()}catch(e){t.textContent="Non riuscito";p.textContent="Questo browser blocca la memoria del sito (forse è in incognito).";b.hidden=true}
+})();
+</script></body></html>

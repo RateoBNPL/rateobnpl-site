@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>
-/* Home: apre la lingua del browser (en, it, de, es). Resta in inglese se si sceglie EN o si arriva da un'altra pagina del sito. Non salva nulla. */
+/* Home: apre la lingua principale del browser se e' it, de o es; per tutte le altre resta l'inglese. Resta in inglese anche se si sceglie EN o si arriva da un'altra pagina del sito. Non salva nulla. */
 (function(){try{
 var l=location,r=document.referrer,own=r.indexOf(l.origin+"/")===0;
 if(l.hash==="#en"||own)return;
-var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];
-for(var i=0;i<a.length;i++){var c=String(a[i]).slice(0,2).toLowerCase();
-if(c==="en")return;
-if(c==="it"||c==="de"||c==="es"){var q=l.search;
+var c=String((navigator.languages&&navigator.languages[0])||navigator.language||"en").slice(0,2).toLowerCase();
+if(c!=="it"&&c!=="de"&&c!=="es")return;
+var q=l.search;
 if(r&&!/[?&](ref|utm_source)=/.test(q))q+=(q?"&":"?")+"ref="+encodeURIComponent(r.split("/")[2]||"");
-l.replace("/"+c+"/"+q+l.hash);return}}
+l.replace("/"+c+"/"+q+l.hash);
 }catch(e){}})();
 </script>
 <title>Rateo BNPL Tracker: Calendar and Reminders for Klarna, PayPal</title>
@@ -48,7 +47,7 @@ img{max-width:100%}
 @media(max-width:700px){h1{font-size:42px!important;letter-spacing:-1px!important}h2{font-size:32px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="61360813-8164-48b3-ae43-b42ff0222f9f" data-domains="rateobnpl.com"></script></head>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="61360813-8164-48b3-ae43-b42ff0222f9f" data-domains="rateobnpl.com" data-exclude-hash="true"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div style="width:100%;box-sizing:border-box;background:#DFEEFB;font-family:Figtree,system-ui,sans-serif;color:#0D1526">
