@@ -3,6 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* Home: apre la lingua del browser (en, it, de, es). Resta in inglese se si sceglie EN o si arriva da un'altra pagina del sito. Non salva nulla. */
+(function(){try{
+var l=location,r=document.referrer,own=r.indexOf(l.origin+"/")===0;
+if(l.hash==="#en"||own)return;
+var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];
+for(var i=0;i<a.length;i++){var c=String(a[i]).slice(0,2).toLowerCase();
+if(c==="en")return;
+if(c==="it"||c==="de"||c==="es"){var q=l.search;
+if(r&&!/[?&](ref|utm_source)=/.test(q))q+=(q?"&":"?")+"ref="+encodeURIComponent(r.split("/")[2]||"");
+l.replace("/"+c+"/"+q+l.hash);return}}
+}catch(e){}})();
+</script>
 <title>Rateo BNPL Tracker: Calendar and Reminders for Klarna, PayPal</title>
 <meta name="description" content="Track every buy now pay later plan in one calendar, with reminders 48 and 24 hours before each payment. No account, no bank login. Free for up to 2 plans.">
 <link rel="canonical" href="https://rateobnpl.com/">
