@@ -9,7 +9,7 @@
 @font-face{font-family:RvInter;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-600.woff2) format("woff2")}
 @font-face{font-family:RvPlex;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-condensed-500.woff2) format("woff2")}
 @font-face{font-family:RvPlex;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-condensed-600.woff2) format("woff2")}
-.ap2{--bg:#DFEEFB;--tx:#0D1526;--mu:#3F5A73;--dim:#7088A0;--card:#FFFFFF;--bd:#BCD7EE;--dv:#DCEAF6;--ac:#1D63B0;--hero:linear-gradient(135deg,#2F73B3,#3079B8,#2F5F95);--hl:#E6F1FC;--warn:#B3261E;--ff:RvInter,Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--fn:RvPlex,"IBM Plex Sans Condensed","Arial Narrow",RvInter,sans-serif;margin:22px 0 8px;font-family:var(--ff)}
+.ap2{--bg:#DFEEFB;--tx:#0D1526;--mu:#3F5A73;--dim:#4F6780;--card:#FFFFFF;--bd:#BCD7EE;--dv:#DCEAF6;--ac:#1D63B0;--hero:linear-gradient(135deg,#2F73B3,#3079B8,#2F5F95);--hl:#E6F1FC;--warn:#B3261E;--ff:RvInter,Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--fn:RvPlex,"IBM Plex Sans Condensed","Arial Narrow",RvInter,sans-serif;margin:22px 0 8px;font-family:var(--ff)}
 .ap2 *{box-sizing:border-box}
 .ap2 .ap2-chip{display:flex;width:fit-content;align-items:center;gap:8px;background:#fff;color:#1D63B0;border:1px solid #1D63B0;border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem;margin:0 auto 14px}
 .ap2 .ap2-cur{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 16px;font-size:.95rem}
@@ -55,9 +55,12 @@
 .ap2 .ap2-seg{display:flex;gap:6px;padding:4px;background:var(--card);border:1px solid var(--bd);border-radius:18px}
 .ap2 .ap2-seg button{flex:1;min-width:0;height:42px;border-radius:14px;font-size:14px;font-weight:600;color:var(--mu);line-height:1.15}
 .ap2 .ap2-seg button[aria-pressed=true]{background:var(--hero);color:#fff}
-.ap2 .ap2-chips{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ap2 .ap2-chips{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.ap2 .ap2-more{display:block;width:100%;min-height:44px;margin-top:8px!important;padding:6px 14px;border-radius:22px;background:var(--card);border:1px solid var(--bd);font-size:14px;font-weight:600;color:var(--tx)}
+.ap2 .ap2-more[aria-pressed=true]{background:rgba(29,99,176,.16);border-color:var(--ac);color:#17508F}
+.ap2 .ap2-hsegs.many{gap:2px}
 .ap2 .ap2-chips button{height:44px;border-radius:22px;background:var(--card);border:1px solid var(--bd);font-size:14px;font-weight:600;color:var(--tx)}
-.ap2 .ap2-chips button[aria-pressed=true]{background:rgba(29,99,176,.16);border-color:var(--ac);color:var(--ac)}
+.ap2 .ap2-chips button[aria-pressed=true]{background:rgba(29,99,176,.16);border-color:var(--ac);color:#17508F}
 .ap2 p.ap2-note{padding:6px 4px 0;font-size:12px;line-height:16px;color:var(--dim)}
 .ap2 .ap2-date{position:relative;color:var(--tx)}
 .ap2 .ap2-date svg{color:var(--ac)}
@@ -140,16 +143,16 @@
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="61360813-8164-48b3-ae43-b42ff0222f9f" data-domains="rateobnpl.com"></script></head><body>
 <header><div class="wrap bar"><a class="brand" href="/de/"><img src="/img/icon-128.png" width="36" height="36" alt=""><span>Rateo<span class="bs"> - BNPL Tracker</span></span></a><nav aria-label="Main"><a class="navl" href="/de/#features">Funktionen</a><a class="navl" href="/de/#screens">Screenshots</a><a class="navl" href="/de/#pro">Preise</a><a class="navl" href="/de/#faq">FAQ</a><a class="navl" href="/de/rechner/ratenkalender/">Rechner</a><span class="lang"><a href="/tools/bnpl-payment-calendar-calculator/" hreflang="en" lang="en">EN</a><a href="/it/strumenti/calcolatore-calendario-rate/" hreflang="it" lang="it">IT</a><a href="/de/rechner/ratenkalender/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/herramientas/calculadora-calendario-cuotas/" hreflang="es" lang="es">ES</a></span><a class="navd" href="/de/#download">Herunterladen</a></nav></div></header>
-<main class="wrap guide calc"><a class="back" href="/de/anleitungen/">← Alle Anleitungen</a><h1>Ratenkalender-Rechner</h1><p>Fülle einen Kauf so aus, wie du es in der Rateo-App tun würdest, und sieh die Fälligkeiten im Kalender erscheinen, genau so, wie die App sie zeigt. Der Rechner läuft in deinem Browser: Es wird nichts gesendet oder gespeichert.</p><section class="ap2" aria-label="App-Vorschau"><span class="ap2-chip"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>App-Vorschau</span><div id="ap2-root"><noscript><p>JavaScript is required.</p></noscript></div><p class="ap2-cap">Das ist eine Vorschau der Rateo-App: dasselbe Formular, derselbe Kalender. Hier wird nichts gespeichert und nichts verlässt dein Gerät; in der App bleiben deine Pläne auf dem Handy, und du bekommst 48 und 24 Stunden vor jeder Zahlung eine Erinnerung.</p></section><div class="guide-cta"><h2>Probiere das in der Rateo-App aus</h2><p>Rateo macht das für jeden Plan, den du hinzufügst: Der Kalender füllt sich von selbst, und du bekommst 48 und 24 Stunden vor jeder Zahlung eine Erinnerung. Kein Konto, kein Bankzugriff, deine Daten bleiben auf dem Handy. Kostenlos bis 2 aktive Pläne.</p><div class="stores"><a href="https://apps.apple.com/app/id6809891707?pt=129429220&amp;ct=website_calc_de&amp;mt=8" rel="noopener" data-umami-event="store-appstore"><img src="/badges/appstore-de.svg" alt="App Store" width="156" height="52"></a><a href="https://play.google.com/store/apps/details?id=it.rateo.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dcalc_de" rel="noopener" data-umami-event="store-googleplay"><img src="/badges/googleplay-en.png" alt="Google Play" width="175" height="52"></a></div><p class="note">Für iPhone und Android</p></div><h2>So funktioniert es</h2><ol><li>Fülle den Kauf aus: Betrag, Artikel, Händler, Anbieter, Karte oder Konto, Anzahl der Raten, Rhythmus (monatlich oder alle 2 Wochen) und Datum der ersten Zahlung.</li><li>Tippe auf „Ratenplan speichern“: Der Plan erscheint im Kalender darunter. Du kannst beliebig viele hinzufügen.</li><li>Schau in den Kalender: Fälligkeitstage sind blau hinterlegt und zeigen den Betrag. Tippe auf einen Tag, um seine Raten zu sehen; die beiden Felder oben zeigen, was noch zu zahlen ist, und die Summe des Monats.</li></ol><h2>Was abgedeckt ist</h2><ul><li>Eine Vorschau der Rateo-App: Die Raten sind monatlich oder alle 2 Wochen und immer gleich hoch (Gesamtbetrag geteilt durch die Anzahl der Raten), wie in der App.</li><li>Finanzierungen mit Zinsen, Gebühren und Verzugskosten werden nicht berechnet. Maßgeblich ist immer deine Planübersicht oder die App des Anbieters.</li><li>Keine Rechts- oder Finanzberatung. Rateo ist nicht mit diesen Anbietern verbunden.</li></ul></main>
-<script type="application/json" id="calc-data">{"lang": "de", "locale": "de-DE", "currency": "€", "s": {"freq": "Zahlungsrhythmus", "everyMonth": "Jeden Monat", "everyTwo": "Alle 2 Wochen", "each": "Betrag pro Rate", "currency": "Währung", "formTitle": "Kaufdetails", "preview": "Planvorschau", "yourPurchase": "Dein Kauf", "ofN": "{n} Raten à", "first": "erste Rate", "amount": "Kaufbetrag", "item": "Artikel", "merchant": "Händler", "provider": "Anbieter", "select": "Auswählen", "src": "Karte oder Konto", "srcCC": "Kreditkarte", "srcBank": "Girokonto", "nInst": "Anzahl Raten", "locked": "Die Anzahl der Raten kann nach der ersten Zahlung nicht mehr geändert werden", "firstDue": "Fälligkeit der ersten Rate", "selDate": "Datum wählen", "monthly": "Monatliche Rate", "save": "Ratenplan speichern", "fill": "Fülle alle Felder aus, um den Ratenplan zu speichern", "other": "Andere (eigener)…", "newProv": "Neuer Anbieter", "provName": "Name des Anbieters", "color": "Farbe", "add": "Hinzufügen", "close": "Schließen", "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], "wk": ["M", "D", "M", "D", "F", "S", "S"], "wkLong": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"], "prev": "Vorheriger Monat", "next": "Nächster Monat", "today": "Heute", "todayLow": "heute", "todo": "Noch zu zahlen", "monthTotal": "Raten im Monat", "paid": "Bezahlt", "upcoming": "Offen", "one": "Rate", "many": "Raten", "none": "Keine Raten an diesem Tag.", "instOf": "Rate {i} von {n}", "overdue": "Überfällig", "tomorrow": "Morgen", "inDays": "In {d} Tagen"}}</script><script>
+<main class="wrap guide calc"><a class="back" href="/de/anleitungen/">← Alle Anleitungen</a><h1>Ratenkalender-Rechner</h1><p>Fülle einen Kauf so aus, wie du es in der Rateo-App tun würdest, und sieh die Fälligkeiten im Kalender erscheinen, genau so, wie die App sie zeigt. Der Rechner läuft in deinem Browser: Es wird nichts gesendet oder gespeichert.</p><section class="ap2" aria-label="App-Vorschau"><span class="ap2-chip"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>App-Vorschau</span><div id="ap2-root"><noscript><p>JavaScript is required.</p></noscript></div><p class="ap2-cap">Das ist eine Vorschau der Rateo-App: dasselbe Formular, derselbe Kalender. Hier wird nichts gespeichert und nichts verlässt dein Gerät; in der App bleiben deine Pläne auf dem Handy, und du bekommst 48 und 24 Stunden vor jeder Zahlung eine Erinnerung.</p></section><div class="guide-cta"><h2>Probiere das in der Rateo-App aus</h2><p>Rateo macht das für jeden Plan, den du hinzufügst: Der Kalender füllt sich von selbst, und du bekommst 48 und 24 Stunden vor jeder Zahlung eine Erinnerung. Kein Konto, kein Bankzugriff, deine Daten bleiben auf dem Handy. Kostenlos bis 2 aktive Pläne.</p><div class="stores"><a href="https://apps.apple.com/app/id6809891707?pt=129429220&amp;ct=website_calc_de&amp;mt=8" rel="noopener" data-umami-event="store-appstore"><img src="/badges/appstore-de.svg" alt="App Store" width="156" height="52"></a><a href="https://play.google.com/store/apps/details?id=it.rateo.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dcalc_de" rel="noopener" data-umami-event="store-googleplay"><img src="/badges/googleplay-en.png" alt="Google Play" width="175" height="52"></a></div><p class="note">Für iPhone und Android</p></div><h2>So funktioniert es</h2><ol><li>Fülle den Kauf aus: Betrag, Artikel, Anbieter, Kreditkarte oder Konto, Anzahl der Raten (von 1 bis 36), Rhythmus (monatlich oder alle 2 Wochen) und Datum der ersten Zahlung. Der Händler ist optional.</li><li>Tippe auf „Ratenplan speichern“: Der Plan erscheint im Kalender darunter. Du kannst beliebig viele hinzufügen.</li><li>Schau in den Kalender: Fälligkeitstage sind blau hinterlegt und zeigen den Betrag. Tippe auf einen Tag, um seine Raten zu sehen; die beiden Felder oben zeigen, was noch zu zahlen ist, und die Summe des Monats.</li></ol><h2>Was abgedeckt ist</h2><ul><li>Eine Vorschau der Rateo-App: Die Raten sind monatlich oder alle 2 Wochen und immer gleich hoch (Gesamtbetrag geteilt durch die Anzahl der Raten), wie in der App.</li><li>Finanzierungen mit Zinsen, Gebühren und Verzugskosten werden nicht berechnet. Maßgeblich ist immer deine Planübersicht oder die App des Anbieters.</li><li>Keine Rechts- oder Finanzberatung. Rateo ist nicht mit diesen Anbietern verbunden.</li></ul></main>
+<script type="application/json" id="calc-data">{"lang": "de", "locale": "de-DE", "currency": "€", "s": {"freq": "Zahlungsrhythmus", "everyMonth": "Jeden Monat", "everyTwo": "Alle 2 Wochen", "each": "Betrag pro Rate", "currency": "Währung", "formTitle": "Kaufdetails", "preview": "Planvorschau", "yourPurchase": "Dein Kauf", "ofN": "{n} Raten à", "first": "erste Rate", "amount": "Kaufbetrag", "item": "Artikel", "merchant": "Händler (optional)", "provider": "Anbieter", "select": "Auswählen", "src": "Zahlungsart", "srcCC": "Kreditkarte", "srcBank": "Girokonto oder Debitkarte", "nInst": "Anzahl Raten", "locked": "Die Anzahl der Raten kann nach der ersten Zahlung nicht mehr geändert werden", "firstDue": "Fälligkeit der ersten Rate", "selDate": "Datum wählen", "monthly": "Monatliche Rate", "save": "Ratenplan speichern", "fill": "Fülle alle Felder aus, um den Ratenplan zu speichern", "other": "Andere (eigener)…", "newProv": "Neuer Anbieter", "provName": "Name des Anbieters", "color": "Farbe", "add": "Hinzufügen", "close": "Schließen", "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], "wk": ["M", "D", "M", "D", "F", "S", "S"], "wkLong": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"], "prev": "Vorheriger Monat", "next": "Nächster Monat", "today": "Heute", "todayLow": "heute", "todo": "Noch zu zahlen", "monthTotal": "Raten im Monat", "paid": "Bezahlt", "upcoming": "Offen", "one": "Rate", "many": "Raten", "none": "Keine Raten an diesem Tag.", "instOf": "Rate {i} von {n}", "overdue": "Überfällig", "tomorrow": "Morgen", "inDays": "In {d} Tagen", "other36": "Andere Anzahl, bis 36", "change": "ändern", "howMany": "Wie viele Raten?", "range": "Von 1 bis 36.", "ok": "OK", "single": "Einmalzahlung", "singleLow": "Einmalzahlung", "dueOne": "Fälligkeitsdatum", "dueLow": "Fälligkeit", "toPay": "Zu zahlender Betrag"}}</script><script>
 (function(){
 var C=JSON.parse(document.getElementById('calc-data').textContent),S=C.s,L=C.lang;
 var root=document.getElementById('ap2-root');
 /* come nell'app: stessi circuiti, colori, numeri di rata e scadenze mensili */
-var PROV=['PayPal','Klarna','Afterpay','Amazon','Scalapay','Shop Pay','Clearpay','Affirm','Alma','Zip'];
-var COL={'Klarna':'#FFB3C7','PayPal':'#0070BA','Amazon':'#FF9900','Afterpay':'#B2FCE4','Clearpay':'#B2FCE4','Affirm':'#4A47F5','Alma':'#F04E23','Scalapay':'#FADCE8','Zip':'#A480F2','Shop Pay':'#5A31F4'};
+var PROV=['PayPal','Klarna','Afterpay','Amazon','Scalapay','Shop Pay','Clearpay','Affirm','Alma','Zip','Satispay','Zilch','Sezzle','Splitit','Oney','Sequra','Riverty','HeyLight','Pagolight','Soisy','Paidy','Atone'];
+var COL={'Klarna':'#FFB3C7','PayPal':'#0070BA','Amazon':'#FF9900','Afterpay':'#B2FCE4','Clearpay':'#B2FCE4','Affirm':'#4A47F5','Alma':'#F04E23','Scalapay':'#FADCE8','Zip':'#A480F2','Shop Pay':'#5A31F4','Satispay':'#F94C43','Zilch':'#2B2B33','Sezzle':'#382757','Splitit':'#098488','Oney':'#84BD06','Sequra':'#00C2A3','Pagolight':'#F60104','Paidy':'#E30E80','Atone':'#25A8D0','HeyLight':'#FFC93C','Riverty':'#0F5C4C','Soisy':'#01AF4F'};
 var SW=['#FFB3C7','#F04E23','#FF9900','#F3C873','#B2FCE4','#17A98A','#5F8DE0','#0070BA','#4A47F5','#A480F2','#8A9AAB','#1F2937'];
-var NS=[3,4,5,6,8,12];
+var NS=[1,3,4,5,6,8,12],MAXN=36;
 var custom=[];
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function own(o,k){return Object.prototype.hasOwnProperty.call(o,k);}
@@ -167,12 +170,20 @@ function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate
 function parseDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');if(!m)return null;var d=new Date(+m[1],+m[2]-1,+m[3]);return (isNaN(d)||+m[1]<1900||+m[1]>2050)?null:d;}
 function same(a,b){return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();}
 function dayDiff(a,b){return Math.round((Date.UTC(a.getFullYear(),a.getMonth(),a.getDate())-Date.UTC(b.getFullYear(),b.getMonth(),b.getDate()))/864e5);}
-function parseAmount(v){var t=String(v||'').trim().replace(/,/g,'.');if(!/^(\d+\.?\d*|\.\d+)$/.test(t))return 0;var n=Number(t);return isFinite(n)?n:0;}
+/* come nell'app: 1.200 e 1,200 sono milleduecento; 1.200,50 e 1,200.50 pure con i centesimi */
+function parseAmount(v){
+  var t=String(v||'').replace(/[\s'\u2019€$£¥₹]/g,''),c=t.lastIndexOf(','),d=t.lastIndexOf('.');
+  if(c>=0&&d>=0)t=c>d?t.replace(/\./g,'').replace(/,/g,'.'):t.replace(/,/g,'');
+  else{var s=c>=0?',':'.';if(t.split(s).length>2||/^[1-9]\d{0,2}[.,]\d{3}$/.test(t))t=t.split(s).join('');else t=t.replace(/,/g,'.');}
+  if(!/^(\d+\.?\d*|\.\d+)$/.test(t))return 0;var n=Number(t);return isFinite(n)?n:0;
+}
 var cur=C.currency;
 var nfE=new Intl.NumberFormat('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2}),
     nfO=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-var CUR=['€','$','£','₹','₦','₱','SAR','RM','Rs','CHF','Rp','¥'];
-var CN={'€':['Euro (€)','Euro (€)','Euro (€)','Euro (€)'],'$':['Dollaro ($)','Dollar ($)','Dollar ($)','Dólar ($)'],'£':['Sterlina (£)','Pound (£)','Pfund (£)','Libra (£)'],'₹':['Rupia indiana (₹)','Indian rupee (₹)','Indische Rupie (₹)','Rupia india (₹)'],'₦':['Naira nigeriana (₦)','Nigerian naira (₦)','Nigerianischer Naira (₦)','Naira nigeriano (₦)'],'₱':['Peso filippino (₱)','Philippine peso (₱)','Philippinischer Peso (₱)','Peso filipino (₱)'],'SAR':['Riyal saudita (SAR)','Saudi riyal (SAR)','Saudi-Riyal (SAR)','Riyal saudí (SAR)'],'RM':['Ringgit malese (RM)','Malaysian ringgit (RM)','Malaysischer Ringgit (RM)','Ringgit malayo (RM)'],'Rs':['Rupia (Rs)','Rupee (Rs)','Rupie (Rs)','Rupia (Rs)'],'CHF':['Franco svizzero (CHF)','Swiss franc (CHF)','Schweizer Franken (CHF)','Franco suizo (CHF)'],'¥':['Yen (¥)','Japanese yen (¥)','Japanischer Yen (¥)','Yen japonés (¥)'],'Rp':['Rupia indonesiana (Rp)','Indonesian rupiah (Rp)','Indonesische Rupiah (Rp)','Rupia indonesia (Rp)']};
+var CUR=['€','$','£','₹','₦','₱','SAR','RM','Rs','CHF','Rp','¥','R$','kr','zł','Kč','Ft','lei','NT$','CN¥'];
+var CN={'€':['Euro (€)','Euro (€)','Euro (€)','Euro (€)'],'$':['Dollaro ($)','Dollar ($)','Dollar ($)','Dólar ($)'],'£':['Sterlina (£)','Pound (£)','Pfund (£)','Libra (£)'],'₹':['Rupia indiana (₹)','Indian rupee (₹)','Indische Rupie (₹)','Rupia india (₹)'],'₦':['Naira nigeriana (₦)','Nigerian naira (₦)','Nigerianischer Naira (₦)','Naira nigeriano (₦)'],'₱':['Peso filippino (₱)','Philippine peso (₱)','Philippinischer Peso (₱)','Peso filipino (₱)'],'SAR':['Riyal saudita (SAR)','Saudi riyal (SAR)','Saudi-Riyal (SAR)','Riyal saudí (SAR)'],'RM':['Ringgit malese (RM)','Malaysian ringgit (RM)','Malaysischer Ringgit (RM)','Ringgit malayo (RM)'],'Rs':['Rupia (Rs)','Rupee (Rs)','Rupie (Rs)','Rupia (Rs)'],'CHF':['Franco svizzero (CHF)','Swiss franc (CHF)','Schweizer Franken (CHF)','Franco suizo (CHF)'],'¥':['Yen (¥)','Japanese yen (¥)','Japanischer Yen (¥)','Yen japonés (¥)'],'Rp':['Rupia indonesiana (Rp)','Indonesian rupiah (Rp)','Indonesische Rupiah (Rp)','Rupia indonesia (Rp)'],'R$':['Real brasiliano (R$)','Brazilian real (R$)','Brasilianischer Real (R$)','Real brasileño (R$)'],'kr':['Corona scandinava (kr)','Scandinavian krone (kr)','Skandinavische Krone (kr)','Corona escandinava (kr)'],'zł':['Zloty polacco (zł)','Polish zloty (zł)','Polnischer Zloty (zł)','Esloti polaco (zł)'],'Kč':['Corona ceca (Kč)','Czech koruna (Kč)','Tschechische Krone (Kč)','Corona checa (Kč)'],'Ft':['Fiorino ungherese (Ft)','Hungarian forint (Ft)','Ungarischer Forint (Ft)','Forinto húngaro (Ft)'],'lei':['Leu rumeno (lei)','Romanian leu (lei)','Rumänischer Leu (lei)','Leu rumano (lei)'],'NT$':['Dollaro taiwanese (NT$)','New Taiwan dollar (NT$)','Taiwan-Dollar (NT$)','Dólar taiwanés (NT$)'],'CN¥':['Yuan cinese (CN¥)','Chinese yuan (CN¥)','Chinesischer Yuan (CN¥)','Yuan chino (CN¥)']};
+var COMMA=['R$','kr','zł','Kč','lei'],NODEC=['¥','Rp','Ft','NT$'];
+function zero(){return NODEC.indexOf(cur)>=0?'0':(cur==='€'||COMMA.indexOf(cur)>=0?'0,00':'0.00');}
 var LI={it:0,en:1,de:2,es:3}[C.lang];if(LI===undefined)LI=1;
 function grp(d,sep,ind){if(d.length<=3)return d;var l=d.slice(-3),r=d.slice(0,-3),n=ind?2:3,g=[];while(r.length>n){g.unshift(r.slice(-n));r=r.slice(0,-n);}if(r)g.unshift(r);return g.join(sep)+sep+l;}
 /* stessi formati dell'app: [prefisso, intero, decimali, suffisso] */
@@ -182,6 +193,8 @@ function pp(v){
   if(cur==='¥'){var y=Math.round(Math.abs(v));return ['¥',(v<0&&y>0?'-':'')+grp(String(y),','),'',''];}
   if(cur==='Rp'){var n=Math.round(Math.abs(v));return ['Rp'+sp,(v<0&&n>0?'-':'')+grp(String(n),'.'),'',''];}
   if(cur==='₹'){var c=Math.round(Math.abs(v)*100),d=String(c%100);if(d.length<2)d='0'+d;return ['₹',(v<0&&c>0?'-':'')+grp(String(Math.floor(c/100)),',',true),'.'+d,''];}
+  if(cur==='NT$'||cur==='Ft'){var k=Math.round(Math.abs(v)),w=(v<0&&k>0?'-':'')+grp(String(k),cur==='Ft'?'\u00A0':',');return cur==='Ft'?['',w,'',sp+'Ft']:['NT$',w,'',''];}
+  if(COMMA.indexOf(cur)>=0){var e=Math.round(Math.abs(v)*100),q=String(e%100);if(q.length<2)q='0'+q;var g=(v<0&&e>0?'-':'')+grp(String(Math.floor(e/100)),cur==='R$'||cur==='lei'?'.':'\u00A0');return cur==='R$'?['R$'+sp,g,','+q,'']:['',g,','+q,sp+cur];}
   f=nfO.format(v);i=f.lastIndexOf('.');
   return [(cur==='SAR'||cur==='RM'||cur==='Rs'||cur==='CHF')?cur+sp:cur,f.slice(0,i),f.slice(i),''];
 }
@@ -207,15 +220,16 @@ root.innerHTML=
 '<div class="ap2-screen" id="ap2-form">'+
  '<div class="ap2-bar"><span class="ic" aria-hidden="true">'+svg(I.l,28)+'</span><span class="t">'+esc(S.formTitle)+'</span></div><div class="ap2-body">'+
  '<div class="ap2-hero" id="ap2-hero"></div>'+
- field('ap2-total',S.amount,'class="num" inputmode="decimal" placeholder="0,00"')+'<span class="sym" id="ap2-sym"></span></div>'+
+ field('ap2-total',S.amount,'class="num" inputmode="decimal" placeholder="'+zero()+'"')+'<span class="sym" id="ap2-sym"></span></div>'+
  field('ap2-title',S.item,'autocapitalize="sentences" maxlength="80"')+'</div>'+
  field('ap2-merch',S.merchant,'autocapitalize="sentences" maxlength="80"')+'</div>'+
  '<span class="ap2-lab" id="ap2-pl">'+esc(S.provider)+'</span><button type="button" class="ap2-box" id="ap2-prov" aria-haspopup="dialog" aria-describedby="ap2-pl"></button>'+
  '<span class="ap2-lab" id="ap2-sl">'+esc(S.src)+'</span><div class="ap2-seg" role="group" aria-labelledby="ap2-sl"><button type="button" data-src="cc" aria-pressed="true">'+esc(S.srcCC)+'</button><button type="button" data-src="bank" aria-pressed="false">'+esc(S.srcBank)+'</button></div>'+
  '<span class="ap2-lab" id="ap2-nl">'+esc(S.nInst)+'</span><div class="ap2-chips" role="group" aria-labelledby="ap2-nl">'+NS.map(function(n){return '<button type="button" data-n="'+n+'" aria-pressed="'+(n===3)+'">'+n+'x</button>';}).join('')+'</div>'+
+ '<button type="button" class="ap2-more" id="ap2-more" aria-haspopup="dialog" aria-pressed="false">'+esc(S.other36)+'</button>'+
  '<p class="ap2-note">'+esc(S.locked)+'</p>'+
- '<span class="ap2-lab" id="ap2-fl">'+esc(S.freq)+'</span><div class="ap2-seg" role="group" aria-labelledby="ap2-fl"><button type="button" data-ev="0" aria-pressed="true">'+esc(S.everyMonth)+'</button><button type="button" data-ev="14" aria-pressed="false">'+esc(S.everyTwo)+'</button></div>'+
- '<span class="ap2-lab">'+esc(S.firstDue)+'</span><label class="ap2-box ap2-date">'+svg(I.cal,20)+'<span id="ap2-dt"></span><input type="date" id="ap2-date" min="1900-01-01" max="2050-12-31" aria-label="'+esc(S.firstDue)+'"></label>'+
+ '<div id="ap2-freq"><span class="ap2-lab" id="ap2-fl">'+esc(S.freq)+'</span><div class="ap2-seg" role="group" aria-labelledby="ap2-fl"><button type="button" data-ev="0" aria-pressed="true">'+esc(S.everyMonth)+'</button><button type="button" data-ev="14" aria-pressed="false">'+esc(S.everyTwo)+'</button></div></div>'+
+ '<span class="ap2-lab" id="ap2-dl">'+esc(S.firstDue)+'</span><label class="ap2-box ap2-date">'+svg(I.cal,20)+'<span id="ap2-dt"></span><input type="date" id="ap2-date" min="1900-01-01" max="2050-12-31" aria-label="'+esc(S.firstDue)+'"></label>'+
  '<span class="ap2-lab" id="ap2-ml">'+esc(S.monthly)+'</span><div class="ap2-box ap2-ro" id="ap2-mon"></div>'+
  '<button type="button" class="ap2-save" id="ap2-save" disabled>'+esc(S.save)+'</button>'+
  '<p class="ap2-hint" id="ap2-hint" role="status">'+esc(S.fill)+'</p>'+
@@ -232,19 +246,21 @@ root.innerHTML=
 
 function $(id){return document.getElementById(id);}
 function each(q,fn){Array.prototype.forEach.call(root.querySelectorAll(q),fn);}
-function valid(){return !!(f.title.trim()&&f.merchant.trim()&&f.prov&&f.src&&f.n>0&&f.first&&parseAmount(f.total)>0);}
+function valid(){return !!(f.title.trim()&&f.prov&&f.src&&f.n>0&&f.first&&parseAmount(f.total)>0);}
 
 function renderForm(){
   var t=parseAmount(f.total),mon=t/f.n,t1=f.title.trim(),t2=f.merchant.trim();
   var ttl=(t1||S.yourPurchase)+(t2?' · '+t2:'');
   var segs='';for(var i=0;i<f.n;i++)segs+='<i></i>';
   $('ap2-hero').innerHTML='<div class="ap2-hrow">'+tile(f.prov,44)+'<div><small>'+esc(S.preview)+'</small><span class="ttl">'+esc(ttl)+'</span></div></div><div class="ap2-dash"></div>'+
-    '<div class="ap2-hfoot"><div><small>'+esc(S.ofN.replace('{n}',f.n))+'</small>'+amount(mon,30,16,'#fff','#E6F1FC')+'</div><div class="r"><small>'+esc(S.first)+'</small><b>'+(f.first?esc(f.first.getDate()+' '+S.months[f.first.getMonth()].toLowerCase()):'—')+'</b></div></div>'+
-    '<div class="ap2-hsegs" aria-hidden="true">'+segs+'</div>';
-  $('ap2-sym').textContent=cur;
+    '<div class="ap2-hfoot"><div><small>'+esc(f.n===1?S.single:S.ofN.replace('{n}',f.n))+'</small>'+amount(mon,30,16,'#fff','#E6F1FC')+'</div><div class="r"><small>'+esc(f.n===1?S.dueLow:S.first)+'</small><b>'+(f.first?esc(f.first.getDate()+' '+S.months[f.first.getMonth()].toLowerCase()):'—')+'</b></div></div>'+
+    '<div class="ap2-hsegs'+(f.n>12?' many':'')+'" aria-hidden="true">'+segs+'</div>';
+  $('ap2-sym').textContent=cur;$('ap2-total').placeholder=zero();
   $('ap2-prov').innerHTML=(f.prov?tile(f.prov,28):'<span class="ap2-ph"></span>')+'<span class="tx'+(f.prov?'':' empty')+'">'+esc(f.prov||S.select)+'</span><span class="empty">'+svg(I.down,22)+'</span>';
   var dt=$('ap2-dt');dt.textContent=f.first?fmtDate.format(f.first):S.selDate;dt.className=f.first?'':'empty';
-  $('ap2-mon').innerHTML=amount(mon,20,13);$('ap2-ml').textContent=f.every===14?S.each:S.monthly;
+  $('ap2-mon').innerHTML=amount(mon,20,13);$('ap2-ml').textContent=f.n===1?S.toPay:(f.every===14?S.each:S.monthly);
+  $('ap2-dl').textContent=f.n===1?S.dueOne:S.firstDue;$('ap2-date').setAttribute('aria-label',f.n===1?S.dueOne:S.firstDue);$('ap2-freq').hidden=f.n===1;
+  var cu=NS.indexOf(f.n)<0,mo=$('ap2-more');mo.textContent=cu?f.n+'x · '+S.change:S.other36;mo.setAttribute('aria-pressed',String(cu));
   var ok=valid();$('ap2-save').disabled=!ok;$('ap2-hint').style.display=ok?'none':'block';
   each('.ap2-seg button[data-src]',function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-src')===f.src));});
   each('.ap2-seg button[data-ev]',function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-ev')===f.every));});
@@ -272,7 +288,7 @@ function card(it){
   if(diff<0){st=S.overdue;cls='w';}else if(diff===0){st=S.today;cls='a';}else if(diff===1){st=S.tomorrow;cls='a';}else{st=S.inDays.replace('{d}',diff);cls='';}
   var segN=Math.min(p.n,12),done=Math.min(segN,Math.ceil(it.i*segN/p.n)),curS=Math.floor(it.i*segN/p.n),s='';
   for(var k=0;k<segN;k++)s+='<i class="'+(k<done?'done':(k===curS?'cur':''))+'"></i>';
-  var of=S.instOf.replace('{i}',it.i+1).replace('{n}',p.n).replace(/ /g,' ');
+  var of=(p.n===1?S.singleLow:S.instOf.replace('{i}',it.i+1).replace('{n}',p.n)).replace(/ /g,' ');
   return '<div class="ap2-card"><div class="ap2-ctop">'+tile(p.prov,44,p.color)+'<div class="mid"><b>'+esc(p.prov)+'</b><span>'+esc(p.title)+' · '+esc(of)+'</span></div>'+amount(p.total/p.n,28,16,'','#3F5A73')+'</div>'+
     '<div class="ap2-cfoot"><span class="st '+cls+'">'+esc(st)+'</span><div class="ap2-segs'+(segN>6?' many':'')+'" aria-hidden="true">'+s+'</div></div></div>';
 }
@@ -343,6 +359,16 @@ function customSheet(){
   $('ap2-add').addEventListener('click',add);
   draw();openSheet();inp.focus();
 }
+function countSheet(){
+  sheet.innerHTML=head(S.howMany)+'<div class="ap2-box"><input id="ap2-nn" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="24" aria-label="'+esc(S.howMany)+'"></div><p class="ap2-note">'+esc(S.range)+'</p><button type="button" class="ap2-save" id="ap2-nok" disabled>'+esc(S.ok)+'</button>';
+  var i=$('ap2-nn');function val(){var t=i.value.trim(),n=/^\d{1,2}$/.test(t)?+t:0;return n>=1&&n<=MAXN?n:0;}
+  function ok(){var n=val();if(!n)return;setN(n);closeSheet();}
+  if(NS.indexOf(f.n)<0)i.value=f.n;$('ap2-nok').disabled=!val();
+  i.addEventListener('input',function(){$('ap2-nok').disabled=!val();});
+  i.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();ok();}});
+  $('ap2-nok').addEventListener('click',ok);openSheet();i.focus();
+}
+function setN(n){f.n=n;if(n===1)f.every=0;renderForm();}
 sheet.addEventListener('click',function(e){
   if(e.target===sheet){var r=sheet.getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right)closeSheet();return;}
   var b=e.target.closest('button');if(!b)return;
@@ -355,7 +381,8 @@ sheet.addEventListener('click',function(e){
 $('ap2-prov').addEventListener('click',providerSheet);
 each('.ap2-seg button[data-src]',function(b){b.addEventListener('click',function(){f.src=b.getAttribute('data-src');renderForm();});});
 each('.ap2-seg button[data-ev]',function(b){b.addEventListener('click',function(){f.every=+b.getAttribute('data-ev');renderForm();});});
-each('.ap2-chips button',function(b){b.addEventListener('click',function(){f.n=+b.getAttribute('data-n');renderForm();});});
+each('.ap2-chips button',function(b){b.addEventListener('click',function(){setN(+b.getAttribute('data-n'));});});
+$('ap2-more').addEventListener('click',countSheet);
 ['input','change'].forEach(function(ev){$('ap2-date').addEventListener(ev,function(){f.first=parseDate(this.value);renderForm();});});
 $('ap2-date').addEventListener('click',function(){try{this.showPicker();}catch(e){}});
 $('ap2-cur').addEventListener('change',function(){cur=this.value;renderForm();renderCal();});
@@ -387,6 +414,6 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){ren
 <div class="fcol"><h3>Rechtliches</h3><a href="/de/privacy/">Datenschutzerklärung</a><a href="/de/data-deletion/">Datenlöschung</a><a href="/de/support/">Support</a></div>
 <div class="fcol fsoc"><h3>Social</h3><a href="https://www.instagram.com/rateo_bnpl_tracker/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span><b>Instagram</b> @rateo_bnpl_tracker</span></a><a href="https://www.tiktok.com/@rateo.bnpl.tracker" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.6 2 4.4 5 4.7"/></svg><span><b>TikTok</b> @rateo.bnpl.tracker</span></a><a href="https://www.youtube.com/@Rateo-BNPLTracker" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg><span><b>YouTube</b> @Rateo-BNPLTracker</span></a></div>
 </div>
-<div class="fbottom"><p class="fdisc">Rateo ist nicht mit Klarna, Afterpay, PayPal, Amazon, Scalapay, Shop Pay, Clearpay, Affirm, Alma oder Zip verbunden.<br>Alle Marken gehören ihren jeweiligen Inhabern. App Store ist eine Dienstleistungsmarke von Apple Inc. Google Play ist eine Marke von Google LLC.</p><p>© 2026 Rateo - BNPL Tracker</p></div>
+<div class="fbottom"><p class="fdisc">Rateo ist nicht mit Klarna, Afterpay, PayPal, Amazon, Scalapay, Shop Pay, Clearpay, Affirm, Alma, Zip oder einem anderen auf dieser Website genannten Anbieter verbunden.<br>Alle Marken gehören ihren jeweiligen Inhabern. App Store ist eine Dienstleistungsmarke von Apple Inc. Google Play ist eine Marke von Google LLC.</p><p>© 2026 Rateo - BNPL Tracker</p></div>
 </div></footer>
 </body></html>
