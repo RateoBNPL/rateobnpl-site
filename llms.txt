@@ -1,6 +1,6 @@
 # Rateo - BNPL Tracker
 
-> Rateo is a mobile app (iPhone and Android) that puts every buy now, pay later plan (Klarna, PayPal, Afterpay, Affirm, Scalapay, Satispay and others) in one calendar, with reminders 48 and 24 hours before each payment. It needs no account and no bank login. The website is available in English, Italian, German and Spanish.
+> Rateo is a mobile app (iPhone and Android) that puts every buy now, pay later plan (Klarna, PayPal, Afterpay, Affirm, Scalapay, Satispay and others) in one calendar, with reminders 48 and 24 hours before each payment. It needs no account and no bank login. The website is available in English, Italian, German and Spanish; the home page and the calculator are also in Japanese.
 
 Rateo is a tracker: it does not lend money, does not connect to banks and does not move payments. The guides on this site quote the providers' own help pages and say when a point is not verified.
 
@@ -71,6 +71,10 @@ Rateo is a tracker: it does not lend money, does not connect to banks and does n
 - [PayPal Paga en 3 plazos: qué pasa si no puedes pagar](https://rateobnpl.com/es/guias/paypal-paga-en-3-plazos-que-pasa-si-no-pagas/): Sin comisión por retraso, pero el contrato de PayPal prevé el registro de la deuda y acciones legales. Qué pasa si no pagas una cuota y qué hacer enseguida.
 - [Rateo, hojas de cálculo y otras apps BNPL: cómo elegir](https://rateobnpl.com/es/guias/rateo-vs-hojas-de-calculo-y-otras-apps-bnpl/): Apps de proveedores, hojas de cálculo, calendario o una app BNPL: qué hace bien cada una, qué revisar y dónde encaja Rateo y dónde no.
 - [Sigue tus pagos de Klarna, Afterpay y Affirm en un sitio](https://rateobnpl.com/es/guias/seguir-pagos-klarna-afterpay-affirm-en-un-solo-sitio/): Cada proveedor muestra solo sus planes. Pon todos los vencimientos de Klarna, Afterpay y Affirm en un calendario, con avisos y sin conectar el banco.
+
+## 日本語
+- [Rateo：後払い・分割払いの支払い日をまとめて管理するアプリ](https://rateobnpl.com/ja/): Paidy、atone、PayPal、Klarnaなどの後払いと分割払いをひとつのカレンダーで管理。支払い日の48時間前と24時間前に通知します。アカウント不要、銀行連携なし。2件まで無料。
+- [後払い・分割払いの支払いカレンダー計算ツール | Rateo](https://rateobnpl.com/ja/tools/payment-calendar/): 金額と初回の支払い日を入れるだけで、Paidy、PayPal、Klarnaなどの支払い予定をカレンダーで確認できます。無料、登録不要。データの送信も保存もしません。
 
 ## Optional
 - [Support](https://rateobnpl.com/support/): contact and help for questions, problems and bug reports
