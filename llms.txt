@@ -10,6 +10,7 @@ Rateo is a tracker: it does not lend money, does not connect to banks and does n
 
 ## Guides (English)
 - [Klarna, Afterpay, Affirm and PayPal Payment Guides](https://rateobnpl.com/guides/): Practical guides to tracking Klarna, Afterpay and Affirm payments and keeping pay later due dates under control.
+- [Best App to Track BNPL Payments, With Reminders: 3 Compared](https://rateobnpl.com/guides/best-app-to-track-bnpl-payments/): Rateo, Frizzbee or Rocket Money? Which app reminds you before a Klarna, Afterpay, Affirm or PayPal payment, what each one costs and what access it asks for.
 - [Affirm vs Afterpay: Late Fees, Interest and Credit (US)](https://rateobnpl.com/guides/affirm-vs-afterpay/): Afterpay can charge up to $8 for a late payment, Affirm charges nothing but reports every plan. Pay in 4 and monthly plans compared from official pages.
 - [Affirm vs Klarna: Fees, Interest and Credit Reporting (US)](https://rateobnpl.com/guides/affirm-vs-klarna/): Affirm charges no late fees but reports every plan to credit bureaus. Klarna can add up to $7. Interest, due dates and Afterpay compared side by side.
 - [Does Affirm Charge Late Fees? Missed Payments Explained](https://rateobnpl.com/guides/does-affirm-charge-late-fees/): Affirm says it never charges late fees. What its help center and terms say about missed payments, credit reporting, hardship support and Pay in 4.
@@ -29,6 +30,7 @@ Rateo is a tracker: it does not lend money, does not connect to banks and does n
 - [Rateo: scadenzario rate BNPL per Klarna, Scalapay, PayPal](https://rateobnpl.com/it/): Tutti i piani paga dopo in un calendario, con promemoria 48 e 24 ore prima di ogni rata. Niente account né accesso alla banca. Gratis fino a 2 piani.
 - [Calcolatore rate: scadenze Klarna, PayPal e Scalapay](https://rateobnpl.com/it/strumenti/calcolatore-calendario-rate/): Inserisci importo e prima scadenza e vedi ogni rata Klarna, PayPal o Scalapay sul calendario. Gratis, senza registrazione: non invia né salva nulla.
 - [Guide a rate: Klarna, PayPal, Scalapay e Satispay](https://rateobnpl.com/it/guide/): Guide pratiche per tenere traccia delle rate Klarna, Scalapay, PayPal e Satispay e non perdere nessuna scadenza.
+- [App per scadenze e pagamenti: 3 a confronto, prezzi e limiti](https://rateobnpl.com/it/guide/app-scadenze-pagamenti-confronto/): Scadenzario, Rateo o Scadenzapp? Quale app ti ricorda bollette, rate e documenti, cosa è gratis, se serve un account e dove ognuna ha dei limiti.
 - [Pagare a rate con PayPal: requisiti e perché non funziona](https://rateobnpl.com/it/guide/come-pagare-a-rate-con-paypal-requisiti-e-rifiuto/): Come pagare a rate con PayPal: importi, requisiti, quante rate e perché Paga in 3 rate non compare, non funziona o viene rifiutato. Cosa controllare prima di riprovare.
 - [Klarna: in quante rate si può pagare? Massimo 3 senza interessi](https://rateobnpl.com/it/guide/klarna-in-quante-rate-si-puo-pagare/): Con Klarna in Italia il massimo senza interessi è 3 rate (o 30 giorni); oltre serve un finanziamento da 6 a 12 mesi. Quando si paga la prima rata.
 - [Klarna Paga in 3 rate: calendario scadenze (una ogni 30 giorni)](https://rateobnpl.com/it/guide/klarna-paga-in-3-rate-calendario-scadenze/): Con Klarna in Italia le 3 rate sono una ogni 30 giorni. Ecco come funziona il calendario e come tenere d'occhio più piani insieme.
@@ -75,6 +77,7 @@ Rateo is a tracker: it does not lend money, does not connect to banks and does n
 ## 日本語
 - [Rateo：後払い・分割払いの支払い日をまとめて管理するアプリ](https://rateobnpl.com/ja/): Paidy、atone、PayPal、Klarnaなどの後払いと分割払いをひとつのカレンダーで管理。支払い日の48時間前と24時間前に通知します。アカウント不要、銀行連携なし。2件まで無料。
 - [後払い・分割払いの支払いカレンダー計算ツール | Rateo](https://rateobnpl.com/ja/tools/payment-calendar/): 金額と初回の支払い日を入れるだけで、Paidy、PayPal、Klarnaなどの支払い予定をカレンダーで確認できます。無料、登録不要。データの送信も保存もしません。
+- [支払い管理アプリ3つを比較：毎月の支払いと後払いを管理](https://rateobnpl.com/ja/guides/payment-management-apps/): マネーフォワード ME、くふうZaim、Rateoを比較。毎月の支払い、カードの引き落とし、後払い・分割払いの管理に向くアプリと、料金、無料でできること、注意点をまとめました。
 
 ## Optional
 - [Support](https://rateobnpl.com/support/): contact and help for questions, problems and bug reports
