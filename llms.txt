@@ -1,6 +1,6 @@
 # Rateo - BNPL Tracker
 
-> Rateo is a mobile app (iPhone and Android) that puts every buy now, pay later plan (Klarna, PayPal, Afterpay, Affirm, Scalapay, Satispay and others) in one calendar, with reminders 48 and 24 hours before each payment. It needs no account and no bank login. The website is available in English, Italian, German and Spanish; the home page and the calculator are also in Japanese.
+> Rateo is a mobile app (iPhone and Android) that puts every buy now, pay later plan (Klarna, PayPal, Afterpay, Affirm, Scalapay, Satispay and others) in one calendar, with reminders 48 and 24 hours before each payment. It needs no account and no bank login. The website is available in English, Italian, German and Spanish; the home page, the calculator and a guide comparing payment apps are also in Japanese.
 
 Rateo is a tracker: it does not lend money, does not connect to banks and does not move payments. The guides on this site quote the providers' own help pages and say when a point is not verified.
 
